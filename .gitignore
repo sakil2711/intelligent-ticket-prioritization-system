@@ -1,0 +1,26 @@
+# Java / Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+build/
+*.class
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env/
+.env
+*.log
+
+# Runtime uploads and local data
+uploads/
+*.tmp

@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Agent Dashboard | Intelligent Ticket System</title>
+        <style>
+        * { box-sizing: border-box; }
+        body {
+        margin: 0;
+        padding: 24px;
+        font-family: Arial, sans-serif;
+        color: #1f2937;
+        background: #f3f5f9;
+        }
+        header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-bottom: 24px;
+        }
+        h1 { margin: 0 0 8px; }
+        .muted { color: #64748b; }
+        .cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+        gap: 16px;
+        margin-bottom: 24px;
+        }
+        .card, .panel {
+        background: white;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 4px 18px #0000000a;
+        }
+        .card h3 { margin: 0 0 12px; font-size: 14px; color: #64748b; }
+        .value { font-size: 28px; font-weight: bold; }
+        .panel { overflow-x: auto; }
+        table { width: 100%; border-collapse: collapse; margin-top: 16px; }
+        th, td {
+        padding: 12px;
+        border-bottom: 1px solid #e5e7eb;
+        text-align: left;
+        vertical-align: top;
+        }
+        th { background: #f8fafc; }
+        button, select {
+        padding: 9px 12px;
+        border-radius: 7px;
+        border: 1px solid #cbd5e1;
+        background: white;
+        }
+        button { cursor: pointer; }
+        .primary { background: #2563eb; color: white; border-color: #2563eb; }
+        .error { color: #b91c1c; }
+        .success { color: #166534; }
+        #message { margin-top: 14px; }
+        </style>
+        </head>
+        <body>
+        <header>
+        <div>
+        <h1>Agent Dashboard</h1>
+        <div class="muted">Intelligent Ticket Prioritization & SLA Monitoring</div>
+        <div id="agentInfo" class="muted"></div>
+        </div>
+        <div>
+        <button onclick="loadTickets()">Refresh</button>
+        <button class="primary" onclick="logout()">Log Out</button>
+        </div>
+        </header>
+
+        <section class="cards">
+        <div class="card"><h3>Total Tickets</h3><div class="value" id="total">—</div></div>
+        <div class="card"><h3>Open Tickets</h3><div class="value" id="open">—</div></div>
+        <div class="card"><h3>High Priority</h3><div class="value" id="high">—</div></div>
+        <div class="card"><h3>Escalated</h3><div class="value" id="escalated">—</div></div>
+        </section>
+
+        <section class="panel">
+        <h2>All Support Tickets</h2>
+        <p class="muted">Review tickets and update their status.</p>
+        <div id="message" role="status" aria-live="polite"></div>
+
+        <table>
+        <thead>
+        <tr>
+        <th>ID</th>
+        <th>Ticket</th>
+        <th>Customer</th>
+        <th>Priority</th>
+        <th>SLA</th>
+        <th>Status</th>
+        <th>Update Status</th>
+        </tr>
+        </thead>
+        <tbody id="ticketRows">
+        <tr><td colspan="7">Loading tickets...</td></tr>
+        </tbody>
+        </table>
+        </section>
+
+        <script>
+        const message = document.getElementById("message");
+        let tickets = [];
+
+        async function api(url, options = {}) {
+        const response = await fetch(url, {
+        credentials: "same-origin",
+        ...options,
+        headers: {
+        ...(options.body ? {"Content-Type": "application/json"} : {}),
+        ...(options.headers || {})
+        }
+        });
+
+        if (response.status === 401 || response.status === 403) {
+        throw new Error("Your session is not authorized. Please log in again or contact the administrator.");
+        }
+
+        const data = await response.json().catch(() => null);
+
+        if (!response.ok) {
+        throw new Error(data?.message || data?.error || `Request failed (${response.status})`);
+        }
+        return data;
+        }
+
+        async function initialize() {
+        try {
+        const user = await api("/auth/me");
+
+        if (user.role !== "AGENT") {
+        window.location.replace("/dashboard.html");
+        return;
+        }
+
+        document.getElementById("agentInfo").textContent =
+        "Signed in as " + (user.fullName || user.email || "Agent");
+
+        await loadTickets();
+        } catch (error) {
+        message.className = "error";
+        message.textContent = error.message;
+        if (error.message.includes("401") || error.message.includes("not authorized")) {
+        window.location.replace("/login.html");
+        }
+        }
+        }
+
+        async function loadTickets() {
+        message.textContent = "";
+        try {
+        const data = await api("/tickets");
+        tickets = Array.isArray(data) ? data : (data.content || []);
+        renderTickets();
+        } catch (error) {
+        message.className = "error";
+        message.textContent = "Could not load tickets: " + error.message;
+        }
+        }
+
+        function renderTickets() {
+        document.getElementById("total").textContent = tickets.length;
+        document.getElementById("open").textContent =
+        tickets.filter(t => String(t.status).toUpperCase() === "OPEN").length;
+        document.getElementById("high").textContent =
+        tickets.filter(t => String(t.priority).toUpperCase() === "HIGH").length;
+        document.getElementById("escalated").textContent =
+        tickets.filter(t => t.escalated === true).length;
+
+        const rows = document.getElementById("ticketRows");
+        rows.replaceChildren();
+
+        if (!tickets.length) {
+        const tr = document.createElement("tr");
+        const td = document.createElement("td");
+        td.colSpan = 7;
+        td.textContent = "No tickets found.";
+        tr.appendChild(td);
+        rows.appendChild(tr);
+        return;
+        }
+
+        tickets.forEach(ticket => {
+        const tr = document.createElement("tr");
+
+        function cell(value) {
+        const td = document.createElement("td");
+        td.textContent = value ?? "—";
+        tr.appendChild(td);
+        return td;
+        }
+
+        cell("#" + ticket.id);
+        cell(ticket.title);
+        cell(ticket.customerName);
+        cell(ticket.priority);
+        cell(ticket.slaHours != null ? ticket.slaHours + " hours" : "—");
+        cell(ticket.status);
+
+        const actionCell = document.createElement("td");
+        const select = document.createElement("select");
+
+        ["OPEN", "IN_PROGRESS", "RESOLVED", "CLOSED"].forEach(status => {
+        const option = document.createElement("option");
+        option.value = status;
+        option.textContent = status.replace("_", " ");
+        option.selected = String(ticket.status).toUpperCase() === status;
+        select.appendChild(option);
+        });
+
+        const button = document.createElement("button");
+        button.textContent = "Save";
+        button.style.marginLeft = "6px";
+        button.addEventListener("click", () =>
+        updateStatus(ticket.id, select.value, button)
+        );
+
+        actionCell.append(select, button);
+        tr.appendChild(actionCell);
+        rows.appendChild(tr);
+        });
+        }
+
+        async function updateStatus(id, status, button) {
+        button.disabled = true;
+        message.textContent = "";
+        try {
+        await api(`/tickets/${id}/status`, {
+        method: "PATCH",
+        body: JSON.stringify({status})
+        });
+        message.className = "success";
+        message.textContent = `Ticket #${id} updated.`;
+        await loadTickets();
+        } catch (error) {
+        message.className = "error";
+        message.textContent = "Status update failed: " + error.message;
+        } finally {
+        button.disabled = false;
+        }
+        }
+
+        async function logout() {
+        try {
+        await fetch("/auth/logout", {
+        method: "POST",
+        credentials: "same-origin"
+        });
+        } finally {
+        window.location.replace("/login.html");
+        }
+        }
+
+        initialize();
+        </script>
+        </body>
+        </html>

@@ -1,0 +1,1201 @@
+title,description,priority
+General enquiry,Customer needs help regarding documentation. The issue is not related to a system failure. No immediate action is required.,LOW
+General enquiry,Customer needs help regarding password. The issue is not related to a system failure. This is a routine enquiry.,LOW
+Cannot access account,Customer reports that login is blocking an important transaction. The issue is affecting a critical service.,HIGH
+Unable to update profile,Customer reports that password reset is responding incorrectly. Please investigate the problem.,MEDIUM
+Database connection failed,Customer reports that login requires immediate attention. This is urgent and needs immediate attention.,HIGH
+Request for information,The customer has a question about office timings. The request is being asked to understand the service. No immediate action is required.,LOW
+Data loss reported,Customer needs help regarding account access. The issue is blocking an important transaction. The issue is affecting a critical service.,HIGH
+Feature enquiry,The customer has a question about features. The request is a general question. The customer is not reporting a system failure.,LOW
+Profile update error,This ticket concerns email. The customer says it is not working correctly. The customer can still use other parts of the application.,MEDIUM
+Operating hours,The customer has a question about general information. The request is needed for reference. No immediate action is required.,LOW
+Pricing information,"Request related to features. According to the customer, it is needed to learn how the application works. There is no service outage.",LOW
+Security breach detected,This ticket concerns login. The customer says it is unavailable. Please investigate this as soon as possible.,HIGH
+Account locked,The customer has a question about application. The request is preventing the customer from completing an important action. This is urgent and needs immediate attention.,HIGH
+General enquiry,"Request related to features. According to the customer, it is being asked to understand the service. The customer only needs general information.",LOW
+Unable to login,The customer has a question about payment. The request is affecting multiple customers. Please investigate this as soon as possible.,HIGH
+Database connection failed,The customer has a question about service. The request is unavailable. Customers are currently unable to continue their work.,HIGH
+Export problem,The customer has a question about form. The request is not working correctly. The customer needs assistance with this feature.,MEDIUM
+Unable to update profile,Customer reports that form has a functional issue. The problem is not blocking the entire service.,MEDIUM
+Service information,"Request related to features. According to the customer, it is requested for general information. There is no service outage.",LOW
+Report generation problem,Customer reports that email has a functional issue. Please investigate the problem.,MEDIUM
+Payment gateway failure,This ticket concerns login. The customer says it is preventing the customer from completing an important action. Business operations are being affected.,HIGH
+Profile picture issue,Customer needs help regarding file upload. The issue is causing difficulty for the customer. The issue affects a routine task.,MEDIUM
+Page display problem,Customer needs help regarding search. The issue is preventing a routine task. The customer can still use other parts of the application.,MEDIUM
+API service down,This ticket concerns service. The customer says it has stopped working in production. This is urgent and needs immediate attention.,HIGH
+Multiple customers affected,"Request related to customer account. According to the customer, it is preventing the customer from completing an important action. Please investigate this as soon as possible.",HIGH
+Payment failed,This ticket concerns account access. The customer says it is affecting multiple customers. The issue is affecting a critical service.,HIGH
+Profile update error,This ticket concerns notification. The customer says it is preventing a routine task. The issue affects a routine task.,MEDIUM
+Search function problem,This ticket concerns dashboard. The customer says it is responding incorrectly. The problem is not blocking the entire service.,MEDIUM
+Data loss reported,Customer needs help regarding service. The issue has stopped working in production. Business operations are being affected.,HIGH
+Page display problem,"Request related to document upload. According to the customer, it is responding incorrectly. The problem is not blocking the entire service.",MEDIUM
+Server is down,Customer reports that service is preventing customers from using the system. The issue is affecting a critical service.,HIGH
+Feedback,"Request related to documentation. According to the customer, it is being asked to understand the service. The customer only needs general information.",LOW
+Unable to download report,Customer reports that attachment is responding incorrectly. The customer can still use other parts of the application.,MEDIUM
+Profile picture issue,"Request related to report. According to the customer, it is not working correctly. The problem is not blocking the entire service.",MEDIUM
+Database connection failed,"Request related to application. According to the customer, it is causing a critical business operation to fail. The issue is affecting a critical service.",HIGH
+Application is slow,The customer has a question about report. The request shows an error during normal use. The customer needs assistance with this feature.,MEDIUM
+Password reset issue,The customer has a question about dashboard. The request has a functional issue. Please investigate the problem.,MEDIUM
+Checkout is not working,"Request related to account access. According to the customer, it is affecting multiple customers. The issue is affecting a critical service.",HIGH
+Application completely down,The customer has a question about security. The request is preventing customers from using the system. Business operations are being affected.,HIGH
+Search function problem,The customer has a question about notification. The request does not complete as expected. Please investigate the problem.,MEDIUM
+How to use the application,"Request related to pricing. According to the customer, it is being asked to understand the service. The customer is not reporting a system failure.",LOW
+Checkout is not working,Customer reports that production server is unavailable. Please investigate this as soon as possible.,HIGH
+Contact information,Customer needs help regarding profile picture. The issue is needed for reference. No immediate action is required.,LOW
+Cannot access account,Customer reports that account access is causing a critical business operation to fail. Please investigate this as soon as possible.,HIGH
+Working hours,The customer has a question about password. The request is being asked to understand the service. The customer only needs general information.,LOW
+Transaction processing stopped,The customer has a question about application. The request requires immediate attention. This is urgent and needs immediate attention.,HIGH
+Cannot access account,"Request related to account access. According to the customer, it has completely failed. The issue is affecting a critical service.",HIGH
+Server is down,"Request related to account access. According to the customer, it is preventing customers from using the system. Please investigate this as soon as possible.",HIGH
+System crash,Customer needs help regarding application. The issue is blocking an important transaction. Please investigate this as soon as possible.,HIGH
+Production system outage,"Request related to transaction. According to the customer, it is unavailable. Please investigate this as soon as possible.",HIGH
+Application feature issue,Customer reports that password reset is causing difficulty for the customer. Please investigate the problem.,MEDIUM
+Application guide,Customer reports that service is not related to a system failure. No immediate action is required.,LOW
+Payment gateway failure,"Request related to application. According to the customer, it has completely failed. The issue is affecting a critical service.",HIGH
+Account locked,Customer reports that customer account has completely failed. Customers are currently unable to continue their work.,HIGH
+Office timings,This ticket concerns working hours. The customer says it is being asked as a normal enquiry. This is a routine enquiry.,LOW
+Data loss reported,Customer needs help regarding transaction. The issue is preventing the customer from completing an important action. Business operations are being affected.,HIGH
+Feature enquiry,This ticket concerns service. The customer says it is being asked as a normal enquiry. The customer only needs general information.,LOW
+General enquiry,Customer reports that application is not related to a system failure. The customer is not reporting a system failure.,LOW
+How to update password,Customer needs help regarding application. The issue is a general question. No immediate action is required.,LOW
+Service unavailable,This ticket concerns application. The customer says it is blocking an important transaction. Business operations are being affected.,HIGH
+API service down,"Request related to service. According to the customer, it has stopped working in production. Please investigate this as soon as possible.",HIGH
+Security breach detected,"Request related to application. According to the customer, it is affecting multiple customers. Business operations are being affected.",HIGH
+Cannot access account,Customer needs help regarding service. The issue has stopped working in production. The issue is affecting a critical service.,HIGH
+Payment gateway failure,This ticket concerns service. The customer says it has stopped working in production. Business operations are being affected.,HIGH
+API service down,Customer reports that payment requires immediate attention. This is urgent and needs immediate attention.,HIGH
+General question,Customer needs help regarding features. The issue is not related to a system failure. There is no service outage.,LOW
+Critical error in production,Customer needs help regarding application. The issue is causing a critical business operation to fail. Customers are currently unable to continue their work.,HIGH
+Attachment upload issue,"Request related to password reset. According to the customer, it does not complete as expected. Please investigate the problem.",MEDIUM
+Email notification issue,The customer has a question about form. The request has a functional issue. The problem is not blocking the entire service.,MEDIUM
+Form submission error,Customer reports that settings is not working correctly. The issue affects a routine task.,MEDIUM
+Filter is not working,"Request related to search. According to the customer, it works sometimes but fails occasionally. The problem is not blocking the entire service.",MEDIUM
+Account locked,This ticket concerns customer account. The customer says it is blocking an important transaction. This is urgent and needs immediate attention.,HIGH
+Feature enquiry,Customer needs help regarding product. The issue is being asked as a normal enquiry. No immediate action is required.,LOW
+Transaction processing stopped,Customer reports that account access is blocking an important transaction. The issue is affecting a critical service.,HIGH
+Payment gateway failure,Customer reports that payment cannot be accessed. Customers are currently unable to continue their work.,HIGH
+Email notification issue,Customer reports that search has a functional issue. The problem is not blocking the entire service.,MEDIUM
+Transaction processing stopped,This ticket concerns security. The customer says it has stopped working in production. The issue is affecting a critical service.,HIGH
+Unable to login,"Request related to payment. According to the customer, it requires immediate attention. Please investigate this as soon as possible.",HIGH
+Pricing information,Customer needs help regarding product. The issue is requested by the customer. The customer only needs general information.,LOW
+General enquiry,The customer has a question about pricing. The request is requested for general information. There is no service outage.,LOW
+General help,This ticket concerns documentation. The customer says it is not related to a system failure. The customer only needs general information.,LOW
+Transaction processing stopped,Customer needs help regarding customer account. The issue is preventing customers from using the system. Customers are currently unable to continue their work.,HIGH
+General help,"Request related to general information. According to the customer, it is requested before using the service. The customer only needs general information.",LOW
+Service unavailable,The customer has a question about security. The request cannot be accessed. Business operations are being affected.,HIGH
+File upload problem,Customer needs help regarding email. The issue works sometimes but fails occasionally. The problem is not blocking the entire service.,MEDIUM
+Contact information,Customer needs help regarding service. The issue is requested by the customer. This is a routine enquiry.,LOW
+Request for information,The customer has a question about general information. The request is needed for reference. No immediate action is required.,LOW
+Critical error in production,Customer reports that login is preventing the customer from completing an important action. Customers are currently unable to continue their work.,HIGH
+Pricing information,Customer reports that contact details is requested before using the service. No immediate action is required.,LOW
+Filter is not working,This ticket concerns document upload. The customer says it has a functional issue. The customer can still use other parts of the application.,MEDIUM
+Export problem,This ticket concerns form. The customer says it is preventing a routine task. Please investigate the problem.,MEDIUM
+Filter is not working,The customer has a question about email. The request shows an error during normal use. The problem is not blocking the entire service.,MEDIUM
+Payment gateway failure,"Request related to transaction. According to the customer, it is unavailable. The issue is affecting a critical service.",HIGH
+Data loss reported,"Request related to account access. According to the customer, it is preventing customers from using the system. The issue is affecting a critical service.",HIGH
+Account information request,"Request related to service. According to the customer, it is needed to learn how the application works. The customer is not reporting a system failure.",LOW
+Unable to update profile,The customer has a question about form. The request is causing difficulty for the customer. The customer can still use other parts of the application.,MEDIUM
+Page display problem,This ticket concerns settings. The customer says it does not complete as expected. The issue affects a routine task.,MEDIUM
+How to change profile picture,The customer has a question about contact details. The request is requested before using the service. This is a routine enquiry.,LOW
+Unauthorized account activity,Customer needs help regarding service. The issue cannot be accessed. This is urgent and needs immediate attention.,HIGH
+Payment failed,The customer has a question about transaction. The request requires immediate attention. Business operations are being affected.,HIGH
+Filter is not working,"Request related to attachment. According to the customer, it works sometimes but fails occasionally. The customer needs assistance with this feature.",MEDIUM
+Database connection failed,"Request related to service. According to the customer, it is affecting multiple customers. Business operations are being affected.",HIGH
+Notification not working,Customer reports that profile does not complete as expected. The customer needs assistance with this feature.,MEDIUM
+Payment failed,Customer reports that account access cannot be accessed. Please investigate this as soon as possible.,HIGH
+Account information request,The customer has a question about application. The request is a routine information request. The customer is not reporting a system failure.,LOW
+Report generation problem,The customer has a question about document upload. The request works sometimes but fails occasionally. Please investigate the problem.,MEDIUM
+Service information,Customer needs help regarding contact details. The issue is requested by the customer. There is no service outage.,LOW
+How to update password,Customer reports that pricing is being asked to understand the service. This is a routine enquiry.,LOW
+Application guide,Customer needs help regarding general information. The issue is being asked to understand the service. This is a routine enquiry.,LOW
+General enquiry,The customer has a question about service. The request is not related to a system failure. No immediate action is required.,LOW
+Critical transaction failure,"Request related to security. According to the customer, it cannot be accessed. Please investigate this as soon as possible.",HIGH
+Account information request,This ticket concerns contact details. The customer says it is requested by the customer. No immediate action is required.,LOW
+API service down,This ticket concerns database. The customer says it is unavailable. Customers are currently unable to continue their work.,HIGH
+Account information request,Customer reports that working hours is a routine information request. The customer is not reporting a system failure.,LOW
+Email notification issue,Customer reports that settings is causing difficulty for the customer. The issue affects a routine task.,MEDIUM
+How to use the application,"Request related to service. According to the customer, it is needed to learn how the application works. No immediate action is required.",LOW
+Critical error in production,Customer reports that database has completely failed. The issue is affecting a critical service.,HIGH
+Checkout is not working,The customer has a question about account access. The request is affecting multiple customers. This is urgent and needs immediate attention.,HIGH
+Report generation problem,Customer needs help regarding notification. The issue is not working correctly. The customer needs assistance with this feature.,MEDIUM
+Transaction processing stopped,Customer reports that login has completely failed. Business operations are being affected.,HIGH
+Dashboard loading problem,Customer needs help regarding dashboard. The issue shows an error during normal use. Please investigate the problem.,MEDIUM
+Operating hours,Customer needs help regarding pricing. The issue is not related to a system failure. The customer only needs general information.,LOW
+Feature enquiry,This ticket concerns working hours. The customer says it is a general question. The customer only needs general information.,LOW
+Documentation request,Customer reports that application is needed for reference. The customer only needs general information.,LOW
+Profile picture issue,This ticket concerns document upload. The customer says it takes longer than expected. The issue affects a routine task.,MEDIUM
+Application guide,Customer needs help regarding features. The issue is being asked to understand the service. There is no service outage.,LOW
+Application completely down,"Request related to account access. According to the customer, it is preventing customers from using the system. Customers are currently unable to continue their work.",HIGH
+Checkout is not working,The customer has a question about payment. The request cannot be accessed. Customers are currently unable to continue their work.,HIGH
+Report generation problem,The customer has a question about attachment. The request is responding incorrectly. The customer can still use other parts of the application.,MEDIUM
+Attachment upload issue,The customer has a question about email. The request has a functional issue. The customer can still use other parts of the application.,MEDIUM
+Security breach detected,The customer has a question about account access. The request is causing a critical business operation to fail. Customers are currently unable to continue their work.,HIGH
+Pricing information,The customer has a question about service. The request is not related to a system failure. There is no service outage.,LOW
+Payment gateway failure,"Request related to database. According to the customer, it is unavailable. This is urgent and needs immediate attention.",HIGH
+Server is down,Customer reports that application is unavailable. Customers are currently unable to continue their work.,HIGH
+Service information,Customer needs help regarding product. The issue is being asked to understand the service. There is no service outage.,LOW
+Unable to upload document,This ticket concerns settings. The customer says it is preventing a routine task. The customer needs assistance with this feature.,MEDIUM
+Profile picture issue,Customer needs help regarding profile. The issue is preventing a routine task. The customer can still use other parts of the application.,MEDIUM
+Profile update error,This ticket concerns profile. The customer says it works sometimes but fails occasionally. The problem is not blocking the entire service.,MEDIUM
+Application is slow,"Request related to password reset. According to the customer, it has a functional issue. The customer can still use other parts of the application.",MEDIUM
+Request for information,The customer has a question about working hours. The request is a general question. This is a routine enquiry.,LOW
+How to use the application,"Request related to documentation. According to the customer, it is a routine information request. No immediate action is required.",LOW
+Report generation problem,Customer reports that password reset is causing difficulty for the customer. Please investigate the problem.,MEDIUM
+Account locked,"Request related to service. According to the customer, it is preventing customers from using the system. Business operations are being affected.",HIGH
+Password reset issue,The customer has a question about notification. The request needs to be checked. The problem is not blocking the entire service.,MEDIUM
+Notification not working,Customer needs help regarding file upload. The issue shows an error during normal use. Please investigate the problem.,MEDIUM
+Application is slow,This ticket concerns settings. The customer says it works sometimes but fails occasionally. Please investigate the problem.,MEDIUM
+Unable to download report,This ticket concerns form. The customer says it takes longer than expected. The issue affects a routine task.,MEDIUM
+Filter is not working,This ticket concerns password reset. The customer says it is causing difficulty for the customer. The customer needs assistance with this feature.,MEDIUM
+Export problem,Customer reports that notification is preventing a routine task. Please investigate the problem.,MEDIUM
+Notification not working,Customer needs help regarding search. The issue is not working correctly. The customer can still use other parts of the application.,MEDIUM
+Feature information,Customer reports that documentation is needed to learn how the application works. This is a routine enquiry.,LOW
+Multiple customers affected,Customer reports that service is preventing the customer from completing an important action. Business operations are being affected.,HIGH
+Settings update issue,The customer has a question about settings. The request does not complete as expected. The issue affects a routine task.,MEDIUM
+Service unavailable,The customer has a question about security. The request requires immediate attention. Please investigate this as soon as possible.,HIGH
+Feature information,Customer needs help regarding profile picture. The issue is a general question. The customer only needs general information.,LOW
+Form submission error,"Request related to attachment. According to the customer, it does not complete as expected. The problem is not blocking the entire service.",MEDIUM
+Database connection failed,This ticket concerns application. The customer says it has completely failed. Please investigate this as soon as possible.,HIGH
+Critical error in production,The customer has a question about login. The request is causing a critical business operation to fail. Please investigate this as soon as possible.,HIGH
+Request for information,Customer reports that general information is a routine information request. There is no service outage.,LOW
+System crash,The customer has a question about payment. The request cannot be accessed. Business operations are being affected.,HIGH
+Documentation request,"Request related to profile picture. According to the customer, it is being asked to understand the service. No immediate action is required.",LOW
+Feedback,This ticket concerns pricing. The customer says it is requested for general information. The customer only needs general information.,LOW
+Feature information,Customer reports that pricing is not related to a system failure. No immediate action is required.,LOW
+Payment gateway failure,"Request related to account access. According to the customer, it is preventing the customer from completing an important action. This is urgent and needs immediate attention.",HIGH
+Cannot access account,Customer needs help regarding login. The issue has completely failed. Please investigate this as soon as possible.,HIGH
+How to update password,"Request related to application. According to the customer, it is being asked to understand the service. The customer only needs general information.",LOW
+Database connection failed,Customer needs help regarding customer account. The issue requires immediate attention. The issue is affecting a critical service.,HIGH
+Contact information,"Request related to features. According to the customer, it is requested for general information. The customer only needs general information.",LOW
+General enquiry,Customer reports that pricing is needed to learn how the application works. This is a routine enquiry.,LOW
+Cannot access account,This ticket concerns application. The customer says it has completely failed. This is urgent and needs immediate attention.,HIGH
+Unable to update profile,The customer has a question about report. The request does not complete as expected. The customer can still use other parts of the application.,MEDIUM
+Contact information,This ticket concerns contact details. The customer says it is being asked to understand the service. The customer is not reporting a system failure.,LOW
+System crash,Customer needs help regarding account access. The issue cannot be accessed. The issue is affecting a critical service.,HIGH
+Data loss reported,Customer reports that security is blocking an important transaction. The issue is affecting a critical service.,HIGH
+Critical error in production,The customer has a question about security. The request is preventing the customer from completing an important action. The issue is affecting a critical service.,HIGH
+Email notification issue,This ticket concerns notification. The customer says it is responding incorrectly. Please investigate the problem.,MEDIUM
+Unauthorized account activity,The customer has a question about service. The request is causing a critical business operation to fail. Please investigate this as soon as possible.,HIGH
+Operating hours,Customer reports that working hours is not related to a system failure. There is no service outage.,LOW
+Service unavailable,Customer needs help regarding payment. The issue is unavailable. Business operations are being affected.,HIGH
+Settings update issue,Customer needs help regarding dashboard. The issue is responding incorrectly. The problem is not blocking the entire service.,MEDIUM
+Settings update issue,This ticket concerns file upload. The customer says it works sometimes but fails occasionally. The problem is not blocking the entire service.,MEDIUM
+How to use the application,This ticket concerns profile picture. The customer says it is being asked to understand the service. No immediate action is required.,LOW
+Production system outage,Customer needs help regarding transaction. The issue is preventing customers from using the system. This is urgent and needs immediate attention.,HIGH
+Application guide,This ticket concerns password. The customer says it is requested before using the service. The customer only needs general information.,LOW
+Account locked,Customer needs help regarding transaction. The issue is unavailable. Customers are currently unable to continue their work.,HIGH
+Feature enquiry,"Request related to pricing. According to the customer, it is needed for reference. The customer is not reporting a system failure.",LOW
+Form submission error,"Request related to report. According to the customer, it is responding incorrectly. The customer can still use other parts of the application.",MEDIUM
+Feedback,The customer has a question about service. The request is needed for reference. This is a routine enquiry.,LOW
+File upload problem,Customer needs help regarding attachment. The issue is not working correctly. The customer needs assistance with this feature.,MEDIUM
+Notification not working,This ticket concerns search. The customer says it does not complete as expected. The customer can still use other parts of the application.,MEDIUM
+Working hours,This ticket concerns service. The customer says it is needed to learn how the application works. The customer only needs general information.,LOW
+Filter is not working,The customer has a question about password reset. The request takes longer than expected. The problem is not blocking the entire service.,MEDIUM
+Data loss reported,Customer reports that customer account cannot be accessed. Business operations are being affected.,HIGH
+General question,The customer has a question about profile picture. The request is needed for reference. The customer is not reporting a system failure.,LOW
+Email notification issue,Customer reports that notification needs to be checked. Please investigate the problem.,MEDIUM
+API service down,This ticket concerns service. The customer says it is preventing customers from using the system. This is urgent and needs immediate attention.,HIGH
+Application completely down,"Request related to login. According to the customer, it requires immediate attention. Customers are currently unable to continue their work.",HIGH
+Pricing information,"Request related to pricing. According to the customer, it is requested before using the service. This is a routine enquiry.",LOW
+Pricing information,Customer reports that office timings is requested by the customer. There is no service outage.,LOW
+Payment gateway failure,This ticket concerns service. The customer says it cannot be accessed. This is urgent and needs immediate attention.,HIGH
+Pricing information,Customer needs help regarding contact details. The issue is requested for general information. There is no service outage.,LOW
+Feedback,Customer reports that general information is requested before using the service. The customer is not reporting a system failure.,LOW
+Unable to download report,"Request related to document upload. According to the customer, it does not complete as expected. The problem is not blocking the entire service.",MEDIUM
+Contact information,This ticket concerns contact details. The customer says it is requested before using the service. There is no service outage.,LOW
+Feature enquiry,Customer needs help regarding application. The issue is being asked as a normal enquiry. No immediate action is required.,LOW
+Data loss reported,Customer needs help regarding service. The issue is preventing customers from using the system. This is urgent and needs immediate attention.,HIGH
+Profile update error,Customer reports that settings needs to be checked. The customer can still use other parts of the application.,MEDIUM
+Unable to upload document,Customer needs help regarding password reset. The issue is causing difficulty for the customer. The issue affects a routine task.,MEDIUM
+Dashboard loading problem,Customer reports that document upload is not working correctly. The customer can still use other parts of the application.,MEDIUM
+Request for information,"Request related to password. According to the customer, it is being asked as a normal enquiry. No immediate action is required.",LOW
+General question,This ticket concerns product. The customer says it is being asked to understand the service. No immediate action is required.,LOW
+Dashboard loading problem,"Request related to dashboard. According to the customer, it is causing difficulty for the customer. The customer needs assistance with this feature.",MEDIUM
+Unable to upload document,This ticket concerns settings. The customer says it works sometimes but fails occasionally. The issue affects a routine task.,MEDIUM
+Pricing information,Customer needs help regarding office timings. The issue is a general question. There is no service outage.,LOW
+Application guide,This ticket concerns service. The customer says it is requested for general information. There is no service outage.,LOW
+Server is down,Customer needs help regarding service. The issue is blocking an important transaction. Please investigate this as soon as possible.,HIGH
+Page display problem,"Request related to form. According to the customer, it is preventing a routine task. The customer can still use other parts of the application.",MEDIUM
+Service unavailable,The customer has a question about production server. The request is unavailable. Please investigate this as soon as possible.,HIGH
+File upload problem,The customer has a question about dashboard. The request is preventing a routine task. Please investigate the problem.,MEDIUM
+Unable to update profile,"Request related to dashboard. According to the customer, it takes longer than expected. The customer can still use other parts of the application.",MEDIUM
+Office timings,Customer reports that general information is needed to learn how the application works. This is a routine enquiry.,LOW
+Pricing information,Customer reports that working hours is requested for general information. This is a routine enquiry.,LOW
+How to change profile picture,"Request related to general information. According to the customer, it is not related to a system failure. No immediate action is required.",LOW
+How to use the application,The customer has a question about features. The request is a routine information request. No immediate action is required.,LOW
+Cannot access account,Customer needs help regarding customer account. The issue has stopped working in production. Business operations are being affected.,HIGH
+File upload problem,Customer needs help regarding dashboard. The issue has a functional issue. The issue affects a routine task.,MEDIUM
+Email notification issue,Customer needs help regarding file upload. The issue is not working correctly. Please investigate the problem.,MEDIUM
+Transaction processing stopped,This ticket concerns production server. The customer says it is blocking an important transaction. Please investigate this as soon as possible.,HIGH
+Checkout is not working,This ticket concerns security. The customer says it is preventing the customer from completing an important action. Business operations are being affected.,HIGH
+Profile update error,Customer needs help regarding attachment. The issue is preventing a routine task. The customer needs assistance with this feature.,MEDIUM
+Database connection failed,This ticket concerns production server. The customer says it requires immediate attention. Customers are currently unable to continue their work.,HIGH
+Unable to login,The customer has a question about payment. The request is blocking an important transaction. Customers are currently unable to continue their work.,HIGH
+Office timings,Customer needs help regarding service. The issue is needed to learn how the application works. The customer only needs general information.,LOW
+Report generation problem,Customer needs help regarding file upload. The issue shows an error during normal use. The issue affects a routine task.,MEDIUM
+Product information,"Request related to office timings. According to the customer, it is requested before using the service. There is no service outage.",LOW
+Critical transaction failure,Customer reports that login is blocking an important transaction. Customers are currently unable to continue their work.,HIGH
+How to change profile picture,"Request related to documentation. According to the customer, it is not related to a system failure. No immediate action is required.",LOW
+Notification not working,Customer reports that report is causing difficulty for the customer. The customer needs assistance with this feature.,MEDIUM
+Operating hours,Customer reports that service is requested for general information. This is a routine enquiry.,LOW
+Office timings,Customer needs help regarding service. The issue is needed for reference. No immediate action is required.,LOW
+Security breach detected,Customer needs help regarding security. The issue requires immediate attention. Please investigate this as soon as possible.,HIGH
+Attachment upload issue,The customer has a question about report. The request needs to be checked. The customer can still use other parts of the application.,MEDIUM
+Checkout is not working,"Request related to payment. According to the customer, it cannot be accessed. Business operations are being affected.",HIGH
+Documentation request,This ticket concerns general information. The customer says it is being asked as a normal enquiry. This is a routine enquiry.,LOW
+Cannot access account,The customer has a question about payment. The request has stopped working in production. Please investigate this as soon as possible.,HIGH
+Profile update error,Customer needs help regarding dashboard. The issue works sometimes but fails occasionally. Please investigate the problem.,MEDIUM
+Settings update issue,The customer has a question about notification. The request is responding incorrectly. The customer can still use other parts of the application.,MEDIUM
+Operating hours,"Request related to application. According to the customer, it is requested by the customer. This is a routine enquiry.",LOW
+Production system outage,The customer has a question about database. The request is causing a critical business operation to fail. The issue is affecting a critical service.,HIGH
+Transaction processing stopped,This ticket concerns application. The customer says it has stopped working in production. Business operations are being affected.,HIGH
+Form submission error,The customer has a question about attachment. The request takes longer than expected. The problem is not blocking the entire service.,MEDIUM
+Unauthorized account activity,This ticket concerns transaction. The customer says it is preventing the customer from completing an important action. This is urgent and needs immediate attention.,HIGH
+Service unavailable,Customer needs help regarding login. The issue has stopped working in production. This is urgent and needs immediate attention.,HIGH
+Critical error in production,Customer needs help regarding security. The issue is causing a critical business operation to fail. Customers are currently unable to continue their work.,HIGH
+Contact information,Customer needs help regarding profile picture. The issue is being asked as a normal enquiry. No immediate action is required.,LOW
+General help,This ticket concerns features. The customer says it is a general question. There is no service outage.,LOW
+System crash,Customer needs help regarding database. The issue is affecting multiple customers. This is urgent and needs immediate attention.,HIGH
+Settings update issue,The customer has a question about search. The request needs to be checked. The problem is not blocking the entire service.,MEDIUM
+Critical transaction failure,Customer needs help regarding transaction. The issue cannot be accessed. Please investigate this as soon as possible.,HIGH
+Office timings,This ticket concerns password. The customer says it is requested by the customer. The customer is not reporting a system failure.,LOW
+Report generation problem,The customer has a question about attachment. The request does not complete as expected. The customer can still use other parts of the application.,MEDIUM
+Checkout is not working,The customer has a question about payment. The request has stopped working in production. Please investigate this as soon as possible.,HIGH
+Feature enquiry,Customer needs help regarding product. The issue is requested by the customer. No immediate action is required.,LOW
+Export problem,Customer reports that password reset takes longer than expected. The customer can still use other parts of the application.,MEDIUM
+Unable to download report,Customer needs help regarding settings. The issue shows an error during normal use. Please investigate the problem.,MEDIUM
+Unable to upload document,"Request related to dashboard. According to the customer, it works sometimes but fails occasionally. The problem is not blocking the entire service.",MEDIUM
+Unable to update profile,The customer has a question about file upload. The request is preventing a routine task. Please investigate the problem.,MEDIUM
+Report generation problem,The customer has a question about attachment. The request takes longer than expected. The problem is not blocking the entire service.,MEDIUM
+How to change profile picture,The customer has a question about password. The request is being asked to understand the service. The customer is not reporting a system failure.,LOW
+Profile picture issue,The customer has a question about report. The request is preventing a routine task. The issue affects a routine task.,MEDIUM
+Password reset issue,Customer reports that profile is preventing a routine task. The customer can still use other parts of the application.,MEDIUM
+Unable to upload document,The customer has a question about email. The request is not working correctly. The problem is not blocking the entire service.,MEDIUM
+Profile update error,This ticket concerns notification. The customer says it has a functional issue. The problem is not blocking the entire service.,MEDIUM
+Operating hours,Customer needs help regarding features. The issue is needed to learn how the application works. No immediate action is required.,LOW
+Data loss reported,This ticket concerns production server. The customer says it is preventing customers from using the system. The issue is affecting a critical service.,HIGH
+Checkout is not working,The customer has a question about production server. The request requires immediate attention. Customers are currently unable to continue their work.,HIGH
+Database connection failed,"Request related to service. According to the customer, it is preventing the customer from completing an important action. This is urgent and needs immediate attention.",HIGH
+Multiple customers affected,"Request related to security. According to the customer, it is preventing the customer from completing an important action. Please investigate this as soon as possible.",HIGH
+Application feature issue,"Request related to file upload. According to the customer, it is responding incorrectly. The customer needs assistance with this feature.",MEDIUM
+API service down,This ticket concerns login. The customer says it requires immediate attention. This is urgent and needs immediate attention.,HIGH
+Pricing information,This ticket concerns contact details. The customer says it is requested before using the service. This is a routine enquiry.,LOW
+Documentation request,Customer reports that application is requested for general information. There is no service outage.,LOW
+Critical transaction failure,"Request related to service. According to the customer, it requires immediate attention. This is urgent and needs immediate attention.",HIGH
+Feedback,Customer reports that features is a general question. No immediate action is required.,LOW
+Notification not working,The customer has a question about form. The request is causing difficulty for the customer. Please investigate the problem.,MEDIUM
+How to update password,Customer reports that service is requested before using the service. This is a routine enquiry.,LOW
+Unable to update profile,Customer reports that attachment is not working correctly. Please investigate the problem.,MEDIUM
+How to change profile picture,This ticket concerns product. The customer says it is requested for general information. This is a routine enquiry.,LOW
+Filter is not working,"Request related to file upload. According to the customer, it is not working correctly. The customer needs assistance with this feature.",MEDIUM
+How to change profile picture,"Request related to features. According to the customer, it is a routine information request. The customer is not reporting a system failure.",LOW
+Unable to download report,This ticket concerns dashboard. The customer says it is preventing a routine task. The issue affects a routine task.,MEDIUM
+Feature information,The customer has a question about office timings. The request is a general question. No immediate action is required.,LOW
+Application is slow,"Request related to search. According to the customer, it is preventing a routine task. The problem is not blocking the entire service.",MEDIUM
+Operating hours,This ticket concerns office timings. The customer says it is requested before using the service. The customer is not reporting a system failure.,LOW
+Database connection failed,"Request related to login. According to the customer, it is affecting multiple customers. Business operations are being affected.",HIGH
+Unable to upload document,This ticket concerns notification. The customer says it shows an error during normal use. The customer can still use other parts of the application.,MEDIUM
+Unable to upload document,Customer reports that notification works sometimes but fails occasionally. Please investigate the problem.,MEDIUM
+Application guide,Customer needs help regarding pricing. The issue is requested for general information. The customer is not reporting a system failure.,LOW
+Contact information,Customer reports that office timings is needed for reference. The customer only needs general information.,LOW
+Account information request,This ticket concerns working hours. The customer says it is a routine information request. This is a routine enquiry.,LOW
+Feedback,Customer needs help regarding features. The issue is needed for reference. This is a routine enquiry.,LOW
+Documentation request,"Request related to general information. According to the customer, it is being asked to understand the service. The customer only needs general information.",LOW
+Critical transaction failure,Customer reports that production server requires immediate attention. The issue is affecting a critical service.,HIGH
+How to use the application,This ticket concerns documentation. The customer says it is requested by the customer. This is a routine enquiry.,LOW
+Report generation problem,Customer needs help regarding attachment. The issue is not working correctly. The issue affects a routine task.,MEDIUM
+How to update password,This ticket concerns password. The customer says it is requested before using the service. The customer is not reporting a system failure.,LOW
+General enquiry,This ticket concerns features. The customer says it is being asked to understand the service. The customer only needs general information.,LOW
+Production system outage,This ticket concerns security. The customer says it is unavailable. Customers are currently unable to continue their work.,HIGH
+Data loss reported,This ticket concerns account access. The customer says it is causing a critical business operation to fail. Business operations are being affected.,HIGH
+Feedback,This ticket concerns password. The customer says it is not related to a system failure. This is a routine enquiry.,LOW
+Checkout is not working,Customer reports that payment requires immediate attention. This is urgent and needs immediate attention.,HIGH
+Critical transaction failure,Customer needs help regarding login. The issue has stopped working in production. The issue is affecting a critical service.,HIGH
+Unable to download report,Customer reports that file upload does not complete as expected. The customer needs assistance with this feature.,MEDIUM
+How to use the application,"Request related to features. According to the customer, it is needed to learn how the application works. This is a routine enquiry.",LOW
+Account locked,"Request related to service. According to the customer, it is unavailable. Business operations are being affected.",HIGH
+Unable to download report,Customer reports that search needs to be checked. The issue affects a routine task.,MEDIUM
+Search function problem,This ticket concerns report. The customer says it shows an error during normal use. The customer can still use other parts of the application.,MEDIUM
+Application guide,This ticket concerns general information. The customer says it is not related to a system failure. No immediate action is required.,LOW
+File upload problem,Customer needs help regarding search. The issue takes longer than expected. Please investigate the problem.,MEDIUM
+How to update password,Customer needs help regarding product. The issue is requested for general information. The customer only needs general information.,LOW
+File upload problem,Customer needs help regarding form. The issue works sometimes but fails occasionally. The customer can still use other parts of the application.,MEDIUM
+General question,"Request related to product. According to the customer, it is being asked to understand the service. The customer only needs general information.",LOW
+Unable to upload document,Customer needs help regarding settings. The issue has a functional issue. The problem is not blocking the entire service.,MEDIUM
+Search function problem,Customer needs help regarding settings. The issue takes longer than expected. The customer needs assistance with this feature.,MEDIUM
+General help,The customer has a question about general information. The request is requested for general information. This is a routine enquiry.,LOW
+Unable to download report,Customer needs help regarding email. The issue needs to be checked. Please investigate the problem.,MEDIUM
+Unable to upload document,This ticket concerns password reset. The customer says it has a functional issue. The problem is not blocking the entire service.,MEDIUM
+Data loss reported,"Request related to security. According to the customer, it is unavailable. Business operations are being affected.",HIGH
+Request for information,This ticket concerns pricing. The customer says it is a general question. This is a routine enquiry.,LOW
+Server is down,"Request related to production server. According to the customer, it is causing a critical business operation to fail. This is urgent and needs immediate attention.",HIGH
+Dashboard loading problem,The customer has a question about file upload. The request does not complete as expected. The issue affects a routine task.,MEDIUM
+Critical error in production,Customer reports that payment has completely failed. This is urgent and needs immediate attention.,HIGH
+Cannot access account,This ticket concerns database. The customer says it is preventing customers from using the system. Customers are currently unable to continue their work.,HIGH
+Cannot access account,Customer reports that customer account is causing a critical business operation to fail. Business operations are being affected.,HIGH
+General question,Customer reports that service is being asked to understand the service. There is no service outage.,LOW
+Unable to update profile,The customer has a question about email. The request is responding incorrectly. The customer can still use other parts of the application.,MEDIUM
+Export problem,This ticket concerns file upload. The customer says it is not working correctly. The customer can still use other parts of the application.,MEDIUM
+Payment gateway failure,"Request related to transaction. According to the customer, it is preventing customers from using the system. Customers are currently unable to continue their work.",HIGH
+Feature enquiry,Customer reports that features is being asked as a normal enquiry. There is no service outage.,LOW
+Critical error in production,This ticket concerns account access. The customer says it is causing a critical business operation to fail. This is urgent and needs immediate attention.,HIGH
+Working hours,Customer needs help regarding product. The issue is requested by the customer. The customer only needs general information.,LOW
+Critical error in production,This ticket concerns transaction. The customer says it is causing a critical business operation to fail. Please investigate this as soon as possible.,HIGH
+Service information,This ticket concerns service. The customer says it is not related to a system failure. The customer only needs general information.,LOW
+Application is slow,This ticket concerns form. The customer says it is causing difficulty for the customer. The customer needs assistance with this feature.,MEDIUM
+Form submission error,The customer has a question about dashboard. The request needs to be checked. The customer can still use other parts of the application.,MEDIUM
+Form submission error,Customer needs help regarding notification. The issue is not working correctly. The problem is not blocking the entire service.,MEDIUM
+Search function problem,"Request related to profile. According to the customer, it is not working correctly. The issue affects a routine task.",MEDIUM
+Unable to download report,The customer has a question about dashboard. The request works sometimes but fails occasionally. The problem is not blocking the entire service.,MEDIUM
+How to use the application,This ticket concerns contact details. The customer says it is requested before using the service. There is no service outage.,LOW
+API service down,This ticket concerns payment. The customer says it is causing a critical business operation to fail. Business operations are being affected.,HIGH
+Server is down,This ticket concerns login. The customer says it is causing a critical business operation to fail. Please investigate this as soon as possible.,HIGH
+Database connection failed,Customer reports that account access has stopped working in production. Business operations are being affected.,HIGH
+Unauthorized account activity,The customer has a question about database. The request is preventing the customer from completing an important action. This is urgent and needs immediate attention.,HIGH
+Service unavailable,Customer needs help regarding application. The issue is preventing the customer from completing an important action. Customers are currently unable to continue their work.,HIGH
+Page display problem,Customer reports that form has a functional issue. The customer needs assistance with this feature.,MEDIUM
+Security breach detected,Customer reports that production server is preventing the customer from completing an important action. Please investigate this as soon as possible.,HIGH
+Service unavailable,The customer has a question about customer account. The request is preventing customers from using the system. The issue is affecting a critical service.,HIGH
+Critical transaction failure,The customer has a question about account access. The request is preventing the customer from completing an important action. Please investigate this as soon as possible.,HIGH
+Filter is not working,"Request related to dashboard. According to the customer, it is causing difficulty for the customer. The customer needs assistance with this feature.",MEDIUM
+Unable to login,This ticket concerns customer account. The customer says it is preventing the customer from completing an important action. This is urgent and needs immediate attention.,HIGH
+Report generation problem,Customer reports that attachment works sometimes but fails occasionally. The problem is not blocking the entire service.,MEDIUM
+Server is down,The customer has a question about application. The request is preventing customers from using the system. The issue is affecting a critical service.,HIGH
+Critical transaction failure,Customer needs help regarding application. The issue is blocking an important transaction. The issue is affecting a critical service.,HIGH
+Application guide,This ticket concerns features. The customer says it is requested by the customer. The customer only needs general information.,LOW
+Feedback,Customer needs help regarding documentation. The issue is needed for reference. No immediate action is required.,LOW
+Product information,Customer reports that working hours is requested for general information. No immediate action is required.,LOW
+Transaction processing stopped,Customer needs help regarding database. The issue has completely failed. This is urgent and needs immediate attention.,HIGH
+Contact information,Customer needs help regarding features. The issue is not related to a system failure. There is no service outage.,LOW
+Profile update error,This ticket concerns profile. The customer says it is causing difficulty for the customer. The customer needs assistance with this feature.,MEDIUM
+Unable to upload document,"Request related to file upload. According to the customer, it is not working correctly. The issue affects a routine task.",MEDIUM
+Application feature issue,The customer has a question about settings. The request is preventing a routine task. The problem is not blocking the entire service.,MEDIUM
+Feature enquiry,This ticket concerns service. The customer says it is requested before using the service. The customer is not reporting a system failure.,LOW
+General help,Customer reports that features is a general question. No immediate action is required.,LOW
+Search function problem,The customer has a question about email. The request shows an error during normal use. The customer can still use other parts of the application.,MEDIUM
+Attachment upload issue,Customer needs help regarding notification. The issue shows an error during normal use. The issue affects a routine task.,MEDIUM
+Unable to download report,This ticket concerns settings. The customer says it is responding incorrectly. The customer needs assistance with this feature.,MEDIUM
+Service information,"Request related to features. According to the customer, it is not related to a system failure. The customer only needs general information.",LOW
+Data loss reported,"Request related to login. According to the customer, it is preventing the customer from completing an important action. Business operations are being affected.",HIGH
+How to change profile picture,Customer needs help regarding general information. The issue is requested before using the service. There is no service outage.,LOW
+Cannot access account,The customer has a question about customer account. The request has completely failed. The issue is affecting a critical service.,HIGH
+How to use the application,Customer reports that application is a general question. No immediate action is required.,LOW
+Feedback,"Request related to service. According to the customer, it is needed for reference. The customer only needs general information.",LOW
+Profile picture issue,Customer needs help regarding profile. The issue works sometimes but fails occasionally. The customer needs assistance with this feature.,MEDIUM
+Feature enquiry,Customer reports that working hours is a routine information request. There is no service outage.,LOW
+Page display problem,The customer has a question about notification. The request shows an error during normal use. Please investigate the problem.,MEDIUM
+Service information,"Request related to office timings. According to the customer, it is requested before using the service. There is no service outage.",LOW
+API service down,Customer needs help regarding payment. The issue requires immediate attention. This is urgent and needs immediate attention.,HIGH
+Unable to download report,"Request related to notification. According to the customer, it takes longer than expected. The issue affects a routine task.",MEDIUM
+Security breach detected,This ticket concerns security. The customer says it has stopped working in production. This is urgent and needs immediate attention.,HIGH
+Working hours,"Request related to product. According to the customer, it is a routine information request. The customer is not reporting a system failure.",LOW
+Unable to update profile,This ticket concerns profile. The customer says it needs to be checked. Please investigate the problem.,MEDIUM
+Account locked,"Request related to service. According to the customer, it is preventing the customer from completing an important action. Business operations are being affected.",HIGH
+How to update password,This ticket concerns service. The customer says it is not related to a system failure. This is a routine enquiry.,LOW
+Unauthorized account activity,Customer needs help regarding production server. The issue has stopped working in production. Please investigate this as soon as possible.,HIGH
+Application feature issue,The customer has a question about search. The request takes longer than expected. The customer needs assistance with this feature.,MEDIUM
+Feedback,"Request related to office timings. According to the customer, it is needed for reference. There is no service outage.",LOW
+Service unavailable,This ticket concerns payment. The customer says it is blocking an important transaction. The issue is affecting a critical service.,HIGH
+Filter is not working,"Request related to file upload. According to the customer, it is causing difficulty for the customer. The customer needs assistance with this feature.",MEDIUM
+Password reset issue,"Request related to settings. According to the customer, it shows an error during normal use. The issue affects a routine task.",MEDIUM
+Profile picture issue,This ticket concerns password reset. The customer says it works sometimes but fails occasionally. The problem is not blocking the entire service.,MEDIUM
+Page display problem,Customer needs help regarding notification. The issue works sometimes but fails occasionally. The problem is not blocking the entire service.,MEDIUM
+Request for information,Customer reports that product is needed to learn how the application works. This is a routine enquiry.,LOW
+Database connection failed,This ticket concerns application. The customer says it is preventing the customer from completing an important action. Please investigate this as soon as possible.,HIGH
+How to change profile picture,The customer has a question about features. The request is being asked as a normal enquiry. There is no service outage.,LOW
+Profile picture issue,Customer reports that file upload is preventing a routine task. The problem is not blocking the entire service.,MEDIUM
+Multiple customers affected,This ticket concerns account access. The customer says it is causing a critical business operation to fail. Please investigate this as soon as possible.,HIGH
+API service down,The customer has a question about application. The request has completely failed. Customers are currently unable to continue their work.,HIGH
+Multiple customers affected,Customer reports that database has stopped working in production. This is urgent and needs immediate attention.,HIGH
+Dashboard loading problem,Customer needs help regarding notification. The issue is not working correctly. The problem is not blocking the entire service.,MEDIUM
+Unable to download report,Customer needs help regarding search. The issue is responding incorrectly. Please investigate the problem.,MEDIUM
+Unable to download report,Customer needs help regarding form. The issue is causing difficulty for the customer. The issue affects a routine task.,MEDIUM
+Password reset issue,"Request related to notification. According to the customer, it works sometimes but fails occasionally. The problem is not blocking the entire service.",MEDIUM
+Page display problem,Customer reports that report does not complete as expected. The customer can still use other parts of the application.,MEDIUM
+Account locked,The customer has a question about security. The request requires immediate attention. Customers are currently unable to continue their work.,HIGH
+Profile picture issue,Customer reports that dashboard is responding incorrectly. The customer can still use other parts of the application.,MEDIUM
+Application is slow,"Request related to form. According to the customer, it is causing difficulty for the customer. The problem is not blocking the entire service.",MEDIUM
+Critical transaction failure,Customer reports that transaction is unavailable. The issue is affecting a critical service.,HIGH
+File upload problem,Customer needs help regarding profile. The issue does not complete as expected. The customer can still use other parts of the application.,MEDIUM
+Dashboard loading problem,Customer needs help regarding notification. The issue takes longer than expected. The issue affects a routine task.,MEDIUM
+Password reset issue,This ticket concerns email. The customer says it is causing difficulty for the customer. The problem is not blocking the entire service.,MEDIUM
+Database connection failed,The customer has a question about customer account. The request has stopped working in production. Please investigate this as soon as possible.,HIGH
+Checkout is not working,"Request related to transaction. According to the customer, it cannot be accessed. This is urgent and needs immediate attention.",HIGH
+Feature enquiry,The customer has a question about documentation. The request is a routine information request. No immediate action is required.,LOW
+Application is slow,Customer reports that email is causing difficulty for the customer. The customer can still use other parts of the application.,MEDIUM
+Password reset issue,Customer reports that profile shows an error during normal use. Please investigate the problem.,MEDIUM
+Production system outage,Customer needs help regarding production server. The issue is preventing customers from using the system. Customers are currently unable to continue their work.,HIGH
+Attachment upload issue,"Request related to file upload. According to the customer, it is responding incorrectly. The customer can still use other parts of the application.",MEDIUM
+How to change profile picture,Customer needs help regarding product. The issue is needed to learn how the application works. No immediate action is required.,LOW
+Application is slow,This ticket concerns dashboard. The customer says it works sometimes but fails occasionally. The customer needs assistance with this feature.,MEDIUM
+Unauthorized account activity,This ticket concerns customer account. The customer says it is blocking an important transaction. Customers are currently unable to continue their work.,HIGH
+Profile picture issue,Customer needs help regarding password reset. The issue has a functional issue. The issue affects a routine task.,MEDIUM
+Checkout is not working,"Request related to transaction. According to the customer, it requires immediate attention. Business operations are being affected.",HIGH
+Security breach detected,This ticket concerns customer account. The customer says it has completely failed. This is urgent and needs immediate attention.,HIGH
+Data loss reported,The customer has a question about application. The request is causing a critical business operation to fail. This is urgent and needs immediate attention.,HIGH
+Unable to upload document,Customer reports that form works sometimes but fails occasionally. The issue affects a routine task.,MEDIUM
+Critical error in production,The customer has a question about customer account. The request is causing a critical business operation to fail. This is urgent and needs immediate attention.,HIGH
+Unable to login,The customer has a question about application. The request cannot be accessed. Business operations are being affected.,HIGH
+Critical error in production,The customer has a question about database. The request is blocking an important transaction. Business operations are being affected.,HIGH
+Feature enquiry,"Request related to office timings. According to the customer, it is being asked as a normal enquiry. This is a routine enquiry.",LOW
+Checkout is not working,Customer reports that payment is affecting multiple customers. The issue is affecting a critical service.,HIGH
+Filter is not working,This ticket concerns attachment. The customer says it is responding incorrectly. The customer can still use other parts of the application.,MEDIUM
+Office timings,Customer needs help regarding working hours. The issue is being asked as a normal enquiry. This is a routine enquiry.,LOW
+Office timings,Customer needs help regarding contact details. The issue is being asked as a normal enquiry. There is no service outage.,LOW
+Page display problem,The customer has a question about document upload. The request is not working correctly. Please investigate the problem.,MEDIUM
+Feedback,The customer has a question about office timings. The request is being asked as a normal enquiry. There is no service outage.,LOW
+Unable to upload document,This ticket concerns report. The customer says it does not complete as expected. The customer needs assistance with this feature.,MEDIUM
+How to update password,"Request related to password. According to the customer, it is not related to a system failure. No immediate action is required.",LOW
+Email notification issue,"Request related to dashboard. According to the customer, it is causing difficulty for the customer. The customer can still use other parts of the application.",MEDIUM
+File upload problem,Customer needs help regarding file upload. The issue is preventing a routine task. The customer needs assistance with this feature.,MEDIUM
+Account locked,This ticket concerns service. The customer says it is blocking an important transaction. Business operations are being affected.,HIGH
+Attachment upload issue,Customer reports that attachment shows an error during normal use. The issue affects a routine task.,MEDIUM
+Export problem,Customer reports that attachment has a functional issue. Please investigate the problem.,MEDIUM
+Application feature issue,"Request related to notification. According to the customer, it is responding incorrectly. Please investigate the problem.",MEDIUM
+Product information,Customer needs help regarding features. The issue is a general question. This is a routine enquiry.,LOW
+Documentation request,"Request related to contact details. According to the customer, it is a routine information request. The customer is not reporting a system failure.",LOW
+API service down,Customer needs help regarding account access. The issue is unavailable. Customers are currently unable to continue their work.,HIGH
+Critical transaction failure,Customer reports that customer account cannot be accessed. This is urgent and needs immediate attention.,HIGH
+Account information request,Customer reports that working hours is needed for reference. The customer is not reporting a system failure.,LOW
+How to use the application,This ticket concerns contact details. The customer says it is requested before using the service. No immediate action is required.,LOW
+Unable to login,The customer has a question about application. The request is unavailable. The issue is affecting a critical service.,HIGH
+Profile picture issue,"Request related to profile. According to the customer, it works sometimes but fails occasionally. Please investigate the problem.",MEDIUM
+Payment gateway failure,This ticket concerns customer account. The customer says it is affecting multiple customers. Please investigate this as soon as possible.,HIGH
+Unauthorized account activity,"Request related to security. According to the customer, it is preventing customers from using the system. Business operations are being affected.",HIGH
+Payment failed,Customer needs help regarding database. The issue is preventing the customer from completing an important action. This is urgent and needs immediate attention.,HIGH
+Request for information,The customer has a question about service. The request is needed for reference. The customer only needs general information.,LOW
+Unable to upload document,Customer reports that report takes longer than expected. The issue affects a routine task.,MEDIUM
+Settings update issue,"Request related to form. According to the customer, it shows an error during normal use. The customer needs assistance with this feature.",MEDIUM
+Account locked,This ticket concerns application. The customer says it is causing a critical business operation to fail. The issue is affecting a critical service.,HIGH
+Account information request,"Request related to pricing. According to the customer, it is being asked to understand the service. This is a routine enquiry.",LOW
+Pricing information,Customer reports that working hours is needed for reference. There is no service outage.,LOW
+Page display problem,"Request related to report. According to the customer, it does not complete as expected. Please investigate the problem.",MEDIUM
+General help,Customer reports that product is a general question. The customer only needs general information.,LOW
+Feature information,"Request related to contact details. According to the customer, it is a routine information request. The customer is not reporting a system failure.",LOW
+Critical transaction failure,The customer has a question about account access. The request requires immediate attention. Customers are currently unable to continue their work.,HIGH
+Profile picture issue,Customer needs help regarding dashboard. The issue is causing difficulty for the customer. The customer needs assistance with this feature.,MEDIUM
+Unable to download report,Customer needs help regarding profile. The issue has a functional issue. The issue affects a routine task.,MEDIUM
+Security breach detected,"Request related to security. According to the customer, it is blocking an important transaction. The issue is affecting a critical service.",HIGH
+Data loss reported,This ticket concerns transaction. The customer says it cannot be accessed. Please investigate this as soon as possible.,HIGH
+Unable to upload document,The customer has a question about document upload. The request takes longer than expected. The issue affects a routine task.,MEDIUM
+Account locked,"Request related to login. According to the customer, it is causing a critical business operation to fail. This is urgent and needs immediate attention.",HIGH
+Office timings,"Request related to office timings. According to the customer, it is being asked as a normal enquiry. There is no service outage.",LOW
+Settings update issue,The customer has a question about attachment. The request works sometimes but fails occasionally. The customer needs assistance with this feature.,MEDIUM
+Unable to upload document,Customer needs help regarding document upload. The issue takes longer than expected. Please investigate the problem.,MEDIUM
+Export problem,Customer reports that report works sometimes but fails occasionally. Please investigate the problem.,MEDIUM
+Multiple customers affected,Customer needs help regarding payment. The issue has completely failed. Please investigate this as soon as possible.,HIGH
+Critical transaction failure,Customer needs help regarding transaction. The issue has completely failed. The issue is affecting a critical service.,HIGH
+Email notification issue,Customer needs help regarding form. The issue works sometimes but fails occasionally. The customer can still use other parts of the application.,MEDIUM
+How to change profile picture,This ticket concerns service. The customer says it is requested before using the service. The customer is not reporting a system failure.,LOW
+Settings update issue,This ticket concerns profile. The customer says it needs to be checked. The customer can still use other parts of the application.,MEDIUM
+Server is down,This ticket concerns login. The customer says it cannot be accessed. The issue is affecting a critical service.,HIGH
+Pricing information,This ticket concerns features. The customer says it is not related to a system failure. No immediate action is required.,LOW
+Production system outage,This ticket concerns transaction. The customer says it is preventing customers from using the system. This is urgent and needs immediate attention.,HIGH
+Data loss reported,Customer reports that production server is blocking an important transaction. This is urgent and needs immediate attention.,HIGH
+Filter is not working,"Request related to profile. According to the customer, it does not complete as expected. The issue affects a routine task.",MEDIUM
+Service unavailable,The customer has a question about account access. The request is unavailable. Please investigate this as soon as possible.,HIGH
+Report generation problem,Customer reports that search needs to be checked. Please investigate the problem.,MEDIUM
+Documentation request,"Request related to office timings. According to the customer, it is a routine information request. No immediate action is required.",LOW
+Email notification issue,"Request related to file upload. According to the customer, it has a functional issue. The problem is not blocking the entire service.",MEDIUM
+Feedback,The customer has a question about product. The request is a routine information request. The customer only needs general information.,LOW
+Documentation request,Customer needs help regarding contact details. The issue is a general question. There is no service outage.,LOW
+Profile picture issue,This ticket concerns search. The customer says it needs to be checked. The customer can still use other parts of the application.,MEDIUM
+Unable to download report,"Request related to email. According to the customer, it is causing difficulty for the customer. The problem is not blocking the entire service.",MEDIUM
+Report generation problem,Customer needs help regarding document upload. The issue is causing difficulty for the customer. The problem is not blocking the entire service.,MEDIUM
+Documentation request,The customer has a question about documentation. The request is requested for general information. No immediate action is required.,LOW
+Service information,This ticket concerns contact details. The customer says it is requested for general information. The customer only needs general information.,LOW
+Critical error in production,This ticket concerns account access. The customer says it is unavailable. Business operations are being affected.,HIGH
+Service unavailable,Customer reports that transaction is causing a critical business operation to fail. Please investigate this as soon as possible.,HIGH
+Dashboard loading problem,"Request related to email. According to the customer, it is responding incorrectly. The customer needs assistance with this feature.",MEDIUM
+Attachment upload issue,Customer needs help regarding email. The issue needs to be checked. The customer can still use other parts of the application.,MEDIUM
+System crash,Customer needs help regarding database. The issue has completely failed. Customers are currently unable to continue their work.,HIGH
+Checkout is not working,Customer reports that payment is causing a critical business operation to fail. Business operations are being affected.,HIGH
+Profile picture issue,This ticket concerns settings. The customer says it shows an error during normal use. The customer can still use other parts of the application.,MEDIUM
+Password reset issue,The customer has a question about email. The request does not complete as expected. The problem is not blocking the entire service.,MEDIUM
+General help,This ticket concerns office timings. The customer says it is requested by the customer. The customer is not reporting a system failure.,LOW
+Product information,The customer has a question about contact details. The request is being asked to understand the service. This is a routine enquiry.,LOW
+Application guide,"Request related to office timings. According to the customer, it is a routine information request. This is a routine enquiry.",LOW
+System crash,Customer needs help regarding production server. The issue has stopped working in production. Please investigate this as soon as possible.,HIGH
+Profile picture issue,Customer needs help regarding attachment. The issue is causing difficulty for the customer. The customer can still use other parts of the application.,MEDIUM
+Report generation problem,Customer reports that settings takes longer than expected. The problem is not blocking the entire service.,MEDIUM
+Security breach detected,Customer needs help regarding security. The issue is blocking an important transaction. The issue is affecting a critical service.,HIGH
+Cannot access account,This ticket concerns account access. The customer says it cannot be accessed. The issue is affecting a critical service.,HIGH
+Operating hours,The customer has a question about documentation. The request is needed for reference. There is no service outage.,LOW
+Checkout is not working,The customer has a question about security. The request requires immediate attention. Customers are currently unable to continue their work.,HIGH
+Server is down,This ticket concerns production server. The customer says it has stopped working in production. Business operations are being affected.,HIGH
+Transaction processing stopped,This ticket concerns production server. The customer says it cannot be accessed. The issue is affecting a critical service.,HIGH
+Feedback,This ticket concerns features. The customer says it is being asked to understand the service. No immediate action is required.,LOW
+Payment gateway failure,Customer reports that application is unavailable. Business operations are being affected.,HIGH
+Application completely down,This ticket concerns application. The customer says it has completely failed. The issue is affecting a critical service.,HIGH
+Contact information,Customer reports that service is being asked as a normal enquiry. There is no service outage.,LOW
+Checkout is not working,Customer reports that production server requires immediate attention. Customers are currently unable to continue their work.,HIGH
+Product information,"Request related to password. According to the customer, it is being asked as a normal enquiry. The customer is not reporting a system failure.",LOW
+Checkout is not working,"Request related to login. According to the customer, it has stopped working in production. This is urgent and needs immediate attention.",HIGH
+Password reset issue,"Request related to form. According to the customer, it is causing difficulty for the customer. The customer can still use other parts of the application.",MEDIUM
+How to change profile picture,"Request related to pricing. According to the customer, it is needed to learn how the application works. This is a routine enquiry.",LOW
+Database connection failed,The customer has a question about account access. The request has stopped working in production. Business operations are being affected.,HIGH
+General help,"Request related to documentation. According to the customer, it is a general question. This is a routine enquiry.",LOW
+Application is slow,Customer needs help regarding notification. The issue has a functional issue. The problem is not blocking the entire service.,MEDIUM
+Application guide,This ticket concerns working hours. The customer says it is a general question. This is a routine enquiry.,LOW
+Cannot access account,Customer reports that payment is causing a critical business operation to fail. The issue is affecting a critical service.,HIGH
+Unable to update profile,Customer needs help regarding dashboard. The issue is causing difficulty for the customer. The customer needs assistance with this feature.,MEDIUM
+How to use the application,Customer needs help regarding profile picture. The issue is needed to learn how the application works. The customer only needs general information.,LOW
+Attachment upload issue,This ticket concerns report. The customer says it is not working correctly. The customer can still use other parts of the application.,MEDIUM
+Server is down,This ticket concerns application. The customer says it is affecting multiple customers. Please investigate this as soon as possible.,HIGH
+How to update password,"Request related to profile picture. According to the customer, it is requested before using the service. The customer is not reporting a system failure.",LOW
+General question,This ticket concerns password. The customer says it is being asked as a normal enquiry. No immediate action is required.,LOW
+Profile update error,Customer needs help regarding password reset. The issue needs to be checked. Please investigate the problem.,MEDIUM
+How to use the application,Customer reports that pricing is a routine information request. The customer only needs general information.,LOW
+Server is down,This ticket concerns login. The customer says it has stopped working in production. This is urgent and needs immediate attention.,HIGH
+Application is slow,Customer needs help regarding file upload. The issue is responding incorrectly. The customer can still use other parts of the application.,MEDIUM
+Working hours,This ticket concerns features. The customer says it is requested before using the service. The customer only needs general information.,LOW
+Security breach detected,This ticket concerns payment. The customer says it is blocking an important transaction. This is urgent and needs immediate attention.,HIGH
+Critical transaction failure,Customer needs help regarding application. The issue requires immediate attention. The issue is affecting a critical service.,HIGH
+Unable to update profile,The customer has a question about file upload. The request is responding incorrectly. The customer can still use other parts of the application.,MEDIUM
+Operating hours,"Request related to product. According to the customer, it is a routine information request. The customer is not reporting a system failure.",LOW
+Critical transaction failure,This ticket concerns customer account. The customer says it has completely failed. Business operations are being affected.,HIGH
+How to use the application,This ticket concerns office timings. The customer says it is requested by the customer. No immediate action is required.,LOW
+Feedback,Customer needs help regarding general information. The issue is needed for reference. There is no service outage.,LOW
+Account information request,Customer needs help regarding features. The issue is needed for reference. The customer is not reporting a system failure.,LOW
+Pricing information,Customer needs help regarding pricing. The issue is requested by the customer. This is a routine enquiry.,LOW
+Report generation problem,Customer reports that form does not complete as expected. The customer can still use other parts of the application.,MEDIUM
+Contact information,"Request related to pricing. According to the customer, it is being asked as a normal enquiry. There is no service outage.",LOW
+Email notification issue,This ticket concerns notification. The customer says it does not complete as expected. The customer needs assistance with this feature.,MEDIUM
+Contact information,"Request related to pricing. According to the customer, it is requested before using the service. This is a routine enquiry.",LOW
+Documentation request,The customer has a question about pricing. The request is requested before using the service. The customer is not reporting a system failure.,LOW
+Attachment upload issue,"Request related to email. According to the customer, it needs to be checked. Please investigate the problem.",MEDIUM
+Password reset issue,Customer reports that document upload works sometimes but fails occasionally. The issue affects a routine task.,MEDIUM
+Operating hours,Customer reports that password is requested by the customer. There is no service outage.,LOW
+Server is down,The customer has a question about payment. The request is affecting multiple customers. Please investigate this as soon as possible.,HIGH
+How to use the application,Customer reports that password is requested by the customer. The customer only needs general information.,LOW
+Data loss reported,The customer has a question about production server. The request is unavailable. Please investigate this as soon as possible.,HIGH
+Server is down,"Request related to security. According to the customer, it is preventing the customer from completing an important action. Please investigate this as soon as possible.",HIGH
+Transaction processing stopped,Customer needs help regarding service. The issue is blocking an important transaction. Please investigate this as soon as possible.,HIGH
+File upload problem,Customer reports that search is causing difficulty for the customer. The customer needs assistance with this feature.,MEDIUM
+Settings update issue,This ticket concerns dashboard. The customer says it works sometimes but fails occasionally. The customer can still use other parts of the application.,MEDIUM
+Page display problem,The customer has a question about email. The request shows an error during normal use. Please investigate the problem.,MEDIUM
+Database connection failed,The customer has a question about database. The request is unavailable. Business operations are being affected.,HIGH
+Search function problem,Customer needs help regarding attachment. The issue shows an error during normal use. The customer can still use other parts of the application.,MEDIUM
+Application is slow,Customer needs help regarding notification. The issue needs to be checked. The customer needs assistance with this feature.,MEDIUM
+Request for information,Customer needs help regarding service. The issue is not related to a system failure. No immediate action is required.,LOW
+Unable to download report,The customer has a question about form. The request has a functional issue. The customer needs assistance with this feature.,MEDIUM
+Documentation request,"Request related to service. According to the customer, it is not related to a system failure. There is no service outage.",LOW
+Filter is not working,This ticket concerns notification. The customer says it takes longer than expected. The issue affects a routine task.,MEDIUM
+Application is slow,Customer needs help regarding notification. The issue is responding incorrectly. Please investigate the problem.,MEDIUM
+Transaction processing stopped,"Request related to customer account. According to the customer, it is preventing the customer from completing an important action. This is urgent and needs immediate attention.",HIGH
+Unauthorized account activity,The customer has a question about transaction. The request has stopped working in production. Business operations are being affected.,HIGH
+Server is down,Customer reports that payment is affecting multiple customers. Customers are currently unable to continue their work.,HIGH
+Unable to login,This ticket concerns security. The customer says it is affecting multiple customers. This is urgent and needs immediate attention.,HIGH
+General enquiry,"Request related to office timings. According to the customer, it is not related to a system failure. The customer is not reporting a system failure.",LOW
+Filter is not working,"Request related to file upload. According to the customer, it shows an error during normal use. The issue affects a routine task.",MEDIUM
+Filter is not working,The customer has a question about settings. The request has a functional issue. The issue affects a routine task.,MEDIUM
+Attachment upload issue,Customer needs help regarding dashboard. The issue is preventing a routine task. The customer needs assistance with this feature.,MEDIUM
+Unable to login,Customer needs help regarding production server. The issue is affecting multiple customers. The issue is affecting a critical service.,HIGH
+Email notification issue,Customer reports that dashboard needs to be checked. The problem is not blocking the entire service.,MEDIUM
+Unable to login,Customer reports that database has stopped working in production. The issue is affecting a critical service.,HIGH
+Product information,"Request related to contact details. According to the customer, it is needed for reference. No immediate action is required.",LOW
+Unable to update profile,Customer reports that profile works sometimes but fails occasionally. The problem is not blocking the entire service.,MEDIUM
+Server is down,This ticket concerns transaction. The customer says it requires immediate attention. Customers are currently unable to continue their work.,HIGH
+How to change profile picture,"Request related to working hours. According to the customer, it is requested before using the service. No immediate action is required.",LOW
+System crash,The customer has a question about payment. The request is affecting multiple customers. Business operations are being affected.,HIGH
+Working hours,This ticket concerns profile picture. The customer says it is requested before using the service. No immediate action is required.,LOW
+Documentation request,"Request related to working hours. According to the customer, it is requested before using the service. No immediate action is required.",LOW
+Cannot access account,This ticket concerns account access. The customer says it requires immediate attention. This is urgent and needs immediate attention.,HIGH
+Server is down,The customer has a question about account access. The request is affecting multiple customers. This is urgent and needs immediate attention.,HIGH
+Server is down,This ticket concerns customer account. The customer says it is blocking an important transaction. Please investigate this as soon as possible.,HIGH
+Security breach detected,Customer reports that security cannot be accessed. Customers are currently unable to continue their work.,HIGH
+How to change profile picture,This ticket concerns application. The customer says it is being asked as a normal enquiry. The customer only needs general information.,LOW
+Unable to login,"Request related to security. According to the customer, it requires immediate attention. Customers are currently unable to continue their work.",HIGH
+How to use the application,"Request related to product. According to the customer, it is needed for reference. No immediate action is required.",LOW
+Attachment upload issue,"Request related to profile. According to the customer, it is preventing a routine task. The problem is not blocking the entire service.",MEDIUM
+Report generation problem,The customer has a question about report. The request shows an error during normal use. Please investigate the problem.,MEDIUM
+General enquiry,This ticket concerns features. The customer says it is needed to learn how the application works. No immediate action is required.,LOW
+Profile update error,This ticket concerns email. The customer says it has a functional issue. The customer needs assistance with this feature.,MEDIUM
+Critical error in production,This ticket concerns payment. The customer says it has stopped working in production. Business operations are being affected.,HIGH
+How to use the application,This ticket concerns working hours. The customer says it is requested by the customer. There is no service outage.,LOW
+System crash,The customer has a question about database. The request is unavailable. Customers are currently unable to continue their work.,HIGH
+Unauthorized account activity,This ticket concerns account access. The customer says it is preventing the customer from completing an important action. This is urgent and needs immediate attention.,HIGH
+Form submission error,Customer reports that profile has a functional issue. The issue affects a routine task.,MEDIUM
+Database connection failed,"Request related to database. According to the customer, it is preventing the customer from completing an important action. This is urgent and needs immediate attention.",HIGH
+Feature information,Customer reports that office timings is requested for general information. The customer only needs general information.,LOW
+Security breach detected,Customer reports that database is unavailable. Customers are currently unable to continue their work.,HIGH
+Feedback,Customer needs help regarding application. The issue is a general question. This is a routine enquiry.,LOW
+Account locked,Customer reports that production server is affecting multiple customers. Business operations are being affected.,HIGH
+Form submission error,This ticket concerns report. The customer says it is causing difficulty for the customer. The issue affects a routine task.,MEDIUM
+General question,This ticket concerns general information. The customer says it is needed to learn how the application works. This is a routine enquiry.,LOW
+Report generation problem,The customer has a question about settings. The request shows an error during normal use. The issue affects a routine task.,MEDIUM
+Notification not working,Customer needs help regarding document upload. The issue has a functional issue. The customer can still use other parts of the application.,MEDIUM
+Service unavailable,Customer reports that payment has completely failed. The issue is affecting a critical service.,HIGH
+General help,"Request related to working hours. According to the customer, it is needed for reference. The customer only needs general information.",LOW
+Unable to update profile,"Request related to email. According to the customer, it needs to be checked. The issue affects a routine task.",MEDIUM
+Application completely down,Customer needs help regarding service. The issue cannot be accessed. This is urgent and needs immediate attention.,HIGH
+Unable to login,This ticket concerns security. The customer says it has completely failed. The issue is affecting a critical service.,HIGH
+General question,Customer needs help regarding password. The issue is needed to learn how the application works. No immediate action is required.,LOW
+Payment gateway failure,The customer has a question about account access. The request requires immediate attention. Business operations are being affected.,HIGH
+General enquiry,The customer has a question about pricing. The request is being asked to understand the service. The customer only needs general information.,LOW
+Settings update issue,"Request related to settings. According to the customer, it is not working correctly. Please investigate the problem.",MEDIUM
+Account information request,"Request related to product. According to the customer, it is being asked as a normal enquiry. The customer is not reporting a system failure.",LOW
+Server is down,Customer needs help regarding account access. The issue cannot be accessed. Please investigate this as soon as possible.,HIGH
+Cannot access account,This ticket concerns login. The customer says it is preventing the customer from completing an important action. Customers are currently unable to continue their work.,HIGH
+Multiple customers affected,This ticket concerns service. The customer says it is preventing the customer from completing an important action. Business operations are being affected.,HIGH
+Feature enquiry,This ticket concerns contact details. The customer says it is needed for reference. There is no service outage.,LOW
+Application is slow,Customer needs help regarding file upload. The issue is preventing a routine task. The issue affects a routine task.,MEDIUM
+Page display problem,Customer reports that password reset shows an error during normal use. The customer can still use other parts of the application.,MEDIUM
+Feature enquiry,The customer has a question about service. The request is requested for general information. This is a routine enquiry.,LOW
+General question,Customer needs help regarding pricing. The issue is requested before using the service. The customer is not reporting a system failure.,LOW
+Form submission error,Customer needs help regarding email. The issue takes longer than expected. The problem is not blocking the entire service.,MEDIUM
+Settings update issue,Customer reports that settings does not complete as expected. The issue affects a routine task.,MEDIUM
+Account locked,Customer needs help regarding transaction. The issue has stopped working in production. Business operations are being affected.,HIGH
+Export problem,The customer has a question about form. The request is causing difficulty for the customer. The problem is not blocking the entire service.,MEDIUM
+Profile picture issue,The customer has a question about profile. The request is not working correctly. The issue affects a routine task.,MEDIUM
+Unable to download report,Customer needs help regarding file upload. The issue takes longer than expected. The issue affects a routine task.,MEDIUM
+How to change profile picture,The customer has a question about working hours. The request is not related to a system failure. The customer only needs general information.,LOW
+Multiple customers affected,Customer needs help regarding customer account. The issue has stopped working in production. Customers are currently unable to continue their work.,HIGH
+How to update password,This ticket concerns general information. The customer says it is not related to a system failure. There is no service outage.,LOW
+How to use the application,Customer reports that profile picture is a general question. This is a routine enquiry.,LOW
+Transaction processing stopped,"Request related to payment. According to the customer, it cannot be accessed. Business operations are being affected.",HIGH
+Email notification issue,The customer has a question about attachment. The request is responding incorrectly. The customer can still use other parts of the application.,MEDIUM
+Multiple customers affected,The customer has a question about service. The request requires immediate attention. Please investigate this as soon as possible.,HIGH
+Email notification issue,Customer reports that profile shows an error during normal use. Please investigate the problem.,MEDIUM
+General question,Customer reports that pricing is needed for reference. The customer only needs general information.,LOW
+Dashboard loading problem,Customer reports that attachment needs to be checked. The issue affects a routine task.,MEDIUM
+Production system outage,This ticket concerns account access. The customer says it requires immediate attention. Business operations are being affected.,HIGH
+Search function problem,Customer reports that report is preventing a routine task. The issue affects a routine task.,MEDIUM
+Data loss reported,Customer needs help regarding customer account. The issue requires immediate attention. The issue is affecting a critical service.,HIGH
+Security breach detected,Customer needs help regarding customer account. The issue cannot be accessed. Customers are currently unable to continue their work.,HIGH
+Working hours,The customer has a question about contact details. The request is requested for general information. The customer only needs general information.,LOW
+How to use the application,This ticket concerns contact details. The customer says it is a general question. The customer only needs general information.,LOW
+Profile update error,Customer reports that dashboard takes longer than expected. The customer can still use other parts of the application.,MEDIUM
+System crash,This ticket concerns customer account. The customer says it is preventing the customer from completing an important action. The issue is affecting a critical service.,HIGH
+Payment gateway failure,"Request related to transaction. According to the customer, it has completely failed. The issue is affecting a critical service.",HIGH
+Feature information,"Request related to documentation. According to the customer, it is needed for reference. There is no service outage.",LOW
+Payment gateway failure,"Request related to payment. According to the customer, it is preventing customers from using the system. Customers are currently unable to continue their work.",HIGH
+General question,Customer reports that general information is not related to a system failure. This is a routine enquiry.,LOW
+Critical error in production,Customer needs help regarding database. The issue has completely failed. This is urgent and needs immediate attention.,HIGH
+Feedback,The customer has a question about product. The request is a routine information request. There is no service outage.,LOW
+Working hours,Customer needs help regarding features. The issue is needed for reference. This is a routine enquiry.,LOW
+Pricing information,"Request related to password. According to the customer, it is needed for reference. There is no service outage.",LOW
+File upload problem,Customer needs help regarding form. The issue is responding incorrectly. The problem is not blocking the entire service.,MEDIUM
+How to change profile picture,Customer reports that service is not related to a system failure. There is no service outage.,LOW
+Search function problem,Customer needs help regarding profile. The issue is responding incorrectly. The problem is not blocking the entire service.,MEDIUM
+General question,Customer reports that application is not related to a system failure. No immediate action is required.,LOW
+General help,Customer reports that service is a general question. The customer only needs general information.,LOW
+Unable to update profile,Customer needs help regarding file upload. The issue works sometimes but fails occasionally. The customer needs assistance with this feature.,MEDIUM
+Service unavailable,"Request related to account access. According to the customer, it is affecting multiple customers. Business operations are being affected.",HIGH
+Dashboard loading problem,Customer needs help regarding attachment. The issue has a functional issue. The customer can still use other parts of the application.,MEDIUM
+Pricing information,Customer needs help regarding service. The issue is requested before using the service. This is a routine enquiry.,LOW
+Operating hours,Customer needs help regarding product. The issue is requested by the customer. This is a routine enquiry.,LOW
+Critical transaction failure,Customer needs help regarding login. The issue has completely failed. Customers are currently unable to continue their work.,HIGH
+Attachment upload issue,"Request related to settings. According to the customer, it needs to be checked. Please investigate the problem.",MEDIUM
+Service unavailable,Customer needs help regarding account access. The issue is causing a critical business operation to fail. Business operations are being affected.,HIGH
+Application guide,This ticket concerns application. The customer says it is needed for reference. The customer is not reporting a system failure.,LOW
+Service information,The customer has a question about working hours. The request is being asked as a normal enquiry. The customer only needs general information.,LOW
+Search function problem,Customer reports that attachment takes longer than expected. The problem is not blocking the entire service.,MEDIUM
+Application guide,Customer reports that office timings is being asked as a normal enquiry. The customer is not reporting a system failure.,LOW
+Export problem,Customer needs help regarding email. The issue works sometimes but fails occasionally. The customer can still use other parts of the application.,MEDIUM
+Production system outage,Customer reports that account access is blocking an important transaction. Please investigate this as soon as possible.,HIGH
+Page display problem,"Request related to search. According to the customer, it is responding incorrectly. The customer needs assistance with this feature.",MEDIUM
+Application feature issue,"Request related to notification. According to the customer, it is responding incorrectly. The customer needs assistance with this feature.",MEDIUM
+Report generation problem,"Request related to search. According to the customer, it takes longer than expected. The problem is not blocking the entire service.",MEDIUM
+Payment gateway failure,"Request related to security. According to the customer, it has stopped working in production. Business operations are being affected.",HIGH
+Account information request,Customer reports that service is being asked as a normal enquiry. There is no service outage.,LOW
+Profile update error,"Request related to attachment. According to the customer, it is causing difficulty for the customer. The problem is not blocking the entire service.",MEDIUM
+Working hours,The customer has a question about features. The request is a routine information request. There is no service outage.,LOW
+Feedback,Customer reports that application is needed for reference. There is no service outage.,LOW
+General enquiry,Customer reports that pricing is needed for reference. There is no service outage.,LOW
+Account locked,The customer has a question about payment. The request is blocking an important transaction. The issue is affecting a critical service.,HIGH
+System crash,The customer has a question about payment. The request has completely failed. This is urgent and needs immediate attention.,HIGH
+Password reset issue,Customer reports that file upload has a functional issue. The issue affects a routine task.,MEDIUM
+Export problem,The customer has a question about search. The request works sometimes but fails occasionally. The problem is not blocking the entire service.,MEDIUM
+Transaction processing stopped,"Request related to production server. According to the customer, it is preventing the customer from completing an important action. Customers are currently unable to continue their work.",HIGH
+Data loss reported,"Request related to customer account. According to the customer, it has stopped working in production. The issue is affecting a critical service.",HIGH
+Export problem,"Request related to report. According to the customer, it shows an error during normal use. The problem is not blocking the entire service.",MEDIUM
+Page display problem,Customer needs help regarding settings. The issue needs to be checked. The customer needs assistance with this feature.,MEDIUM
+Critical error in production,This ticket concerns login. The customer says it cannot be accessed. Please investigate this as soon as possible.,HIGH
+General question,This ticket concerns service. The customer says it is requested by the customer. The customer is not reporting a system failure.,LOW
+Unable to update profile,This ticket concerns file upload. The customer says it is not working correctly. Please investigate the problem.,MEDIUM
+Profile picture issue,"Request related to dashboard. According to the customer, it is not working correctly. The issue affects a routine task.",MEDIUM
+Report generation problem,This ticket concerns attachment. The customer says it shows an error during normal use. The customer needs assistance with this feature.,MEDIUM
+Contact information,Customer needs help regarding office timings. The issue is being asked as a normal enquiry. The customer is not reporting a system failure.,LOW
+Search function problem,The customer has a question about dashboard. The request is responding incorrectly. The customer needs assistance with this feature.,MEDIUM
+Application is slow,Customer reports that attachment works sometimes but fails occasionally. The issue affects a routine task.,MEDIUM
+Documentation request,Customer reports that profile picture is requested by the customer. The customer is not reporting a system failure.,LOW
+How to change profile picture,"Request related to application. According to the customer, it is a general question. There is no service outage.",LOW
+General enquiry,The customer has a question about working hours. The request is a routine information request. No immediate action is required.,LOW
+General enquiry,Customer reports that pricing is requested before using the service. The customer only needs general information.,LOW
+Unauthorized account activity,"Request related to customer account. According to the customer, it is unavailable. Please investigate this as soon as possible.",HIGH
+Unauthorized account activity,Customer reports that login is affecting multiple customers. This is urgent and needs immediate attention.,HIGH
+Critical transaction failure,This ticket concerns account access. The customer says it is causing a critical business operation to fail. Please investigate this as soon as possible.,HIGH
+Pricing information,Customer reports that pricing is a routine information request. The customer only needs general information.,LOW
+Security breach detected,The customer has a question about production server. The request is preventing customers from using the system. Customers are currently unable to continue their work.,HIGH
+Email notification issue,Customer reports that file upload is responding incorrectly. The issue affects a routine task.,MEDIUM
+How to update password,Customer reports that application is requested by the customer. The customer is not reporting a system failure.,LOW
+Unable to download report,Customer reports that profile takes longer than expected. Please investigate the problem.,MEDIUM
+Multiple customers affected,Customer needs help regarding database. The issue is blocking an important transaction. Please investigate this as soon as possible.,HIGH
+API service down,"Request related to payment. According to the customer, it has stopped working in production. The issue is affecting a critical service.",HIGH
+Multiple customers affected,Customer needs help regarding application. The issue is blocking an important transaction. Business operations are being affected.,HIGH
+Attachment upload issue,Customer reports that file upload is causing difficulty for the customer. Please investigate the problem.,MEDIUM
+Production system outage,The customer has a question about service. The request is causing a critical business operation to fail. This is urgent and needs immediate attention.,HIGH
+Production system outage,This ticket concerns login. The customer says it is causing a critical business operation to fail. This is urgent and needs immediate attention.,HIGH
+Profile update error,Customer needs help regarding notification. The issue has a functional issue. The issue affects a routine task.,MEDIUM
+Account information request,"Request related to product. According to the customer, it is being asked as a normal enquiry. This is a routine enquiry.",LOW
+Documentation request,Customer reports that features is requested by the customer. There is no service outage.,LOW
+Form submission error,Customer reports that attachment needs to be checked. The problem is not blocking the entire service.,MEDIUM
+General enquiry,The customer has a question about contact details. The request is requested before using the service. There is no service outage.,LOW
+Payment failed,Customer reports that security is unavailable. The issue is affecting a critical service.,HIGH
+File upload problem,Customer reports that profile has a functional issue. The customer can still use other parts of the application.,MEDIUM
+Product information,The customer has a question about password. The request is being asked as a normal enquiry. This is a routine enquiry.,LOW
+Account locked,Customer reports that customer account has stopped working in production. Business operations are being affected.,HIGH
+Cannot access account,Customer needs help regarding production server. The issue is blocking an important transaction. Business operations are being affected.,HIGH
+Feedback,Customer reports that password is a routine information request. The customer is not reporting a system failure.,LOW
+Feature information,Customer reports that application is needed for reference. There is no service outage.,LOW
+API service down,"Request related to security. According to the customer, it is unavailable. The issue is affecting a critical service.",HIGH
+How to use the application,"Request related to contact details. According to the customer, it is a routine information request. The customer only needs general information.",LOW
+API service down,This ticket concerns service. The customer says it has completely failed. Business operations are being affected.,HIGH
+How to use the application,Customer reports that general information is being asked as a normal enquiry. There is no service outage.,LOW
+Multiple customers affected,Customer needs help regarding transaction. The issue is causing a critical business operation to fail. Business operations are being affected.,HIGH
+Notification not working,Customer reports that settings shows an error during normal use. The customer needs assistance with this feature.,MEDIUM
+Application completely down,This ticket concerns security. The customer says it is affecting multiple customers. This is urgent and needs immediate attention.,HIGH
+Application feature issue,"Request related to file upload. According to the customer, it is not working correctly. The issue affects a routine task.",MEDIUM
+Application is slow,This ticket concerns dashboard. The customer says it needs to be checked. The customer needs assistance with this feature.,MEDIUM
+Data loss reported,Customer reports that database is blocking an important transaction. This is urgent and needs immediate attention.,HIGH
+Checkout is not working,Customer reports that payment is unavailable. This is urgent and needs immediate attention.,HIGH
+How to change profile picture,"Request related to features. According to the customer, it is requested before using the service. There is no service outage.",LOW
+Unable to upload document,Customer needs help regarding settings. The issue takes longer than expected. Please investigate the problem.,MEDIUM
+Password reset issue,Customer reports that settings has a functional issue. The issue affects a routine task.,MEDIUM
+Password reset issue,Customer needs help regarding search. The issue is preventing a routine task. The issue affects a routine task.,MEDIUM
+Application completely down,Customer needs help regarding service. The issue has completely failed. Business operations are being affected.,HIGH
+Checkout is not working,Customer needs help regarding service. The issue cannot be accessed. This is urgent and needs immediate attention.,HIGH
+Payment gateway failure,This ticket concerns database. The customer says it requires immediate attention. Please investigate this as soon as possible.,HIGH
+Unable to update profile,"Request related to file upload. According to the customer, it works sometimes but fails occasionally. The problem is not blocking the entire service.",MEDIUM
+How to change profile picture,The customer has a question about contact details. The request is requested before using the service. No immediate action is required.,LOW
+File upload problem,Customer needs help regarding settings. The issue works sometimes but fails occasionally. The issue affects a routine task.,MEDIUM
+Critical error in production,"Request related to transaction. According to the customer, it requires immediate attention. This is urgent and needs immediate attention.",HIGH
+Form submission error,Customer reports that password reset is causing difficulty for the customer. Please investigate the problem.,MEDIUM
+How to update password,The customer has a question about documentation. The request is requested for general information. The customer is not reporting a system failure.,LOW
+Profile picture issue,The customer has a question about report. The request does not complete as expected. The issue affects a routine task.,MEDIUM
+Export problem,Customer needs help regarding email. The issue is responding incorrectly. The problem is not blocking the entire service.,MEDIUM
+Dashboard loading problem,"Request related to email. According to the customer, it is responding incorrectly. Please investigate the problem.",MEDIUM
+Report generation problem,The customer has a question about settings. The request has a functional issue. The customer needs assistance with this feature.,MEDIUM
+Request for information,"Request related to product. According to the customer, it is requested for general information. The customer is not reporting a system failure.",LOW
+Contact information,Customer needs help regarding product. The issue is requested before using the service. This is a routine enquiry.,LOW
+Multiple customers affected,This ticket concerns security. The customer says it cannot be accessed. Please investigate this as soon as possible.,HIGH
+Checkout is not working,Customer reports that application has stopped working in production. This is urgent and needs immediate attention.,HIGH
+Password reset issue,Customer reports that profile works sometimes but fails occasionally. The customer needs assistance with this feature.,MEDIUM
+Settings update issue,The customer has a question about attachment. The request takes longer than expected. The customer needs assistance with this feature.,MEDIUM
+Product information,Customer reports that contact details is being asked to understand the service. The customer is not reporting a system failure.,LOW
+Unauthorized account activity,The customer has a question about account access. The request has completely failed. Business operations are being affected.,HIGH
+File upload problem,This ticket concerns report. The customer says it shows an error during normal use. The issue affects a routine task.,MEDIUM
+Password reset issue,"Request related to settings. According to the customer, it shows an error during normal use. Please investigate the problem.",MEDIUM
+General help,"Request related to documentation. According to the customer, it is being asked to understand the service. No immediate action is required.",LOW
+Unable to update profile,Customer needs help regarding form. The issue is not working correctly. The issue affects a routine task.,MEDIUM
+Feature enquiry,Customer needs help regarding working hours. The issue is needed for reference. There is no service outage.,LOW
+Application guide,Customer reports that general information is a general question. The customer is not reporting a system failure.,LOW
+Critical transaction failure,Customer needs help regarding account access. The issue has completely failed. This is urgent and needs immediate attention.,HIGH
+Unable to upload document,The customer has a question about profile. The request shows an error during normal use. The problem is not blocking the entire service.,MEDIUM
+Payment gateway failure,Customer reports that service is preventing customers from using the system. This is urgent and needs immediate attention.,HIGH
+Service unavailable,The customer has a question about security. The request is preventing customers from using the system. Please investigate this as soon as possible.,HIGH
+Filter is not working,Customer needs help regarding settings. The issue works sometimes but fails occasionally. The issue affects a routine task.,MEDIUM
+Unable to login,Customer reports that transaction cannot be accessed. This is urgent and needs immediate attention.,HIGH
+Payment failed,"Request related to customer account. According to the customer, it cannot be accessed. Customers are currently unable to continue their work.",HIGH
+Export problem,"Request related to dashboard. According to the customer, it has a functional issue. The issue affects a routine task.",MEDIUM
+Server is down,"Request related to account access. According to the customer, it is causing a critical business operation to fail. The issue is affecting a critical service.",HIGH
+Security breach detected,Customer reports that account access has completely failed. This is urgent and needs immediate attention.,HIGH
+Security breach detected,Customer needs help regarding service. The issue has stopped working in production. Customers are currently unable to continue their work.,HIGH
+Notification not working,Customer reports that file upload shows an error during normal use. The issue affects a routine task.,MEDIUM
+How to use the application,The customer has a question about application. The request is a routine information request. The customer only needs general information.,LOW
+Unable to login,Customer needs help regarding account access. The issue has stopped working in production. This is urgent and needs immediate attention.,HIGH
+Cannot access account,This ticket concerns transaction. The customer says it requires immediate attention. Business operations are being affected.,HIGH
+Service information,Customer needs help regarding contact details. The issue is requested for general information. There is no service outage.,LOW
+Unable to upload document,Customer needs help regarding report. The issue shows an error during normal use. Please investigate the problem.,MEDIUM
+Working hours,This ticket concerns working hours. The customer says it is a general question. There is no service outage.,LOW
+Export problem,This ticket concerns dashboard. The customer says it works sometimes but fails occasionally. Please investigate the problem.,MEDIUM
+How to use the application,The customer has a question about profile picture. The request is needed for reference. No immediate action is required.,LOW
+Settings update issue,The customer has a question about form. The request is not working correctly. Please investigate the problem.,MEDIUM
+API service down,Customer needs help regarding security. The issue cannot be accessed. Customers are currently unable to continue their work.,HIGH
+Production system outage,Customer reports that payment is affecting multiple customers. Please investigate this as soon as possible.,HIGH
+Working hours,Customer reports that product is requested for general information. There is no service outage.,LOW
+Unauthorized account activity,Customer needs help regarding account access. The issue has completely failed. Customers are currently unable to continue their work.,HIGH
+Multiple customers affected,Customer reports that payment is unavailable. The issue is affecting a critical service.,HIGH
+Account locked,Customer reports that transaction is preventing customers from using the system. Please investigate this as soon as possible.,HIGH
+Contact information,The customer has a question about service. The request is needed for reference. No immediate action is required.,LOW
+Attachment upload issue,This ticket concerns notification. The customer says it is responding incorrectly. The issue affects a routine task.,MEDIUM
+Unable to download report,The customer has a question about document upload. The request has a functional issue. The customer needs assistance with this feature.,MEDIUM
+Unable to download report,"Request related to document upload. According to the customer, it works sometimes but fails occasionally. The customer needs assistance with this feature.",MEDIUM
+Checkout is not working,Customer reports that payment is unavailable. Customers are currently unable to continue their work.,HIGH
+Email notification issue,Customer reports that profile is preventing a routine task. The customer needs assistance with this feature.,MEDIUM
+Profile picture issue,The customer has a question about notification. The request does not complete as expected. The issue affects a routine task.,MEDIUM
+Account locked,"Request related to security. According to the customer, it is blocking an important transaction. This is urgent and needs immediate attention.",HIGH
+General enquiry,The customer has a question about documentation. The request is requested by the customer. The customer only needs general information.,LOW
+Cannot access account,Customer needs help regarding production server. The issue is unavailable. The issue is affecting a critical service.,HIGH
+Form submission error,"Request related to attachment. According to the customer, it works sometimes but fails occasionally. The problem is not blocking the entire service.",MEDIUM
+File upload problem,"Request related to search. According to the customer, it has a functional issue. The customer needs assistance with this feature.",MEDIUM
+Data loss reported,This ticket concerns application. The customer says it is blocking an important transaction. Please investigate this as soon as possible.,HIGH
+Office timings,Customer needs help regarding profile picture. The issue is a routine information request. There is no service outage.,LOW
+Contact information,The customer has a question about password. The request is requested before using the service. This is a routine enquiry.,LOW
+Production system outage,"Request related to customer account. According to the customer, it is unavailable. The issue is affecting a critical service.",HIGH
+Application completely down,Customer reports that application is preventing customers from using the system. The issue is affecting a critical service.,HIGH
+Email notification issue,Customer needs help regarding password reset. The issue works sometimes but fails occasionally. The customer can still use other parts of the application.,MEDIUM
+Service unavailable,Customer reports that service requires immediate attention. Please investigate this as soon as possible.,HIGH
+Working hours,"Request related to application. According to the customer, it is needed for reference. This is a routine enquiry.",LOW
+Application is slow,This ticket concerns email. The customer says it shows an error during normal use. The problem is not blocking the entire service.,MEDIUM
+How to use the application,Customer needs help regarding password. The issue is a general question. This is a routine enquiry.,LOW
+Feature enquiry,This ticket concerns service. The customer says it is requested by the customer. There is no service outage.,LOW
+File upload problem,This ticket concerns notification. The customer says it is preventing a routine task. The customer needs assistance with this feature.,MEDIUM
+Feature information,Customer reports that profile picture is needed for reference. The customer only needs general information.,LOW
+Form submission error,The customer has a question about form. The request is preventing a routine task. The customer needs assistance with this feature.,MEDIUM
+Notification not working,Customer needs help regarding email. The issue has a functional issue. The customer needs assistance with this feature.,MEDIUM
+How to update password,Customer needs help regarding features. The issue is not related to a system failure. This is a routine enquiry.,LOW
+General help,The customer has a question about product. The request is being asked as a normal enquiry. The customer is not reporting a system failure.,LOW
+Critical transaction failure,"Request related to login. According to the customer, it cannot be accessed. This is urgent and needs immediate attention.",HIGH
+Service unavailable,Customer reports that account access is unavailable. This is urgent and needs immediate attention.,HIGH
+Multiple customers affected,The customer has a question about application. The request is blocking an important transaction. The issue is affecting a critical service.,HIGH
+General question,This ticket concerns password. The customer says it is a general question. This is a routine enquiry.,LOW
+Request for information,"Request related to working hours. According to the customer, it is not related to a system failure. No immediate action is required.",LOW
+Documentation request,This ticket concerns application. The customer says it is being asked as a normal enquiry. No immediate action is required.,LOW
+Filter is not working,Customer reports that dashboard shows an error during normal use. The problem is not blocking the entire service.,MEDIUM
+Pricing information,Customer reports that password is needed to learn how the application works. The customer is not reporting a system failure.,LOW
+Report generation problem,The customer has a question about report. The request does not complete as expected. The customer can still use other parts of the application.,MEDIUM
+Cannot access account,Customer reports that login is preventing the customer from completing an important action. Customers are currently unable to continue their work.,HIGH
+Dashboard loading problem,The customer has a question about document upload. The request is preventing a routine task. Please investigate the problem.,MEDIUM
+Application is slow,"Request related to profile. According to the customer, it is not working correctly. The problem is not blocking the entire service.",MEDIUM
+Request for information,Customer needs help regarding profile picture. The issue is requested for general information. This is a routine enquiry.,LOW
+Transaction processing stopped,Customer reports that service is affecting multiple customers. This is urgent and needs immediate attention.,HIGH
+Report generation problem,Customer reports that dashboard is not working correctly. Please investigate the problem.,MEDIUM
+Service information,"Request related to office timings. According to the customer, it is not related to a system failure. The customer is not reporting a system failure.",LOW
+Notification not working,This ticket concerns file upload. The customer says it is responding incorrectly. Please investigate the problem.,MEDIUM
+Pricing information,Customer needs help regarding pricing. The issue is a routine information request. The customer only needs general information.,LOW
+Search function problem,Customer reports that report needs to be checked. The customer needs assistance with this feature.,MEDIUM
+Contact information,"Request related to general information. According to the customer, it is needed for reference. There is no service outage.",LOW
+Export problem,The customer has a question about report. The request is causing difficulty for the customer. The problem is not blocking the entire service.,MEDIUM
+Profile picture issue,This ticket concerns email. The customer says it is responding incorrectly. Please investigate the problem.,MEDIUM
+Unable to login,The customer has a question about security. The request has stopped working in production. The issue is affecting a critical service.,HIGH
+Critical error in production,The customer has a question about database. The request is unavailable. Please investigate this as soon as possible.,HIGH
+Critical error in production,This ticket concerns service. The customer says it cannot be accessed. This is urgent and needs immediate attention.,HIGH
+Service unavailable,"Request related to payment. According to the customer, it is preventing customers from using the system. Please investigate this as soon as possible.",HIGH
+Product information,Customer needs help regarding general information. The issue is needed for reference. There is no service outage.,LOW
+Working hours,Customer needs help regarding profile picture. The issue is a general question. There is no service outage.,LOW
+API service down,Customer reports that application is causing a critical business operation to fail. This is urgent and needs immediate attention.,HIGH
+Security breach detected,This ticket concerns login. The customer says it has stopped working in production. Please investigate this as soon as possible.,HIGH
+Documentation request,Customer reports that documentation is a general question. The customer is not reporting a system failure.,LOW
+Office timings,This ticket concerns product. The customer says it is a general question. The customer only needs general information.,LOW
+Attachment upload issue,"Request related to form. According to the customer, it works sometimes but fails occasionally. The issue affects a routine task.",MEDIUM
+Service unavailable,"Request related to payment. According to the customer, it is unavailable. Customers are currently unable to continue their work.",HIGH
+Server is down,Customer reports that account access is affecting multiple customers. Customers are currently unable to continue their work.,HIGH
+File upload problem,Customer reports that report is causing difficulty for the customer. The customer needs assistance with this feature.,MEDIUM
+System crash,Customer needs help regarding production server. The issue is preventing customers from using the system. The issue is affecting a critical service.,HIGH
+Operating hours,Customer reports that working hours is requested for general information. This is a routine enquiry.,LOW
+General question,This ticket concerns application. The customer says it is requested by the customer. There is no service outage.,LOW
+Profile update error,This ticket concerns notification. The customer says it takes longer than expected. Please investigate the problem.,MEDIUM
+Service information,This ticket concerns contact details. The customer says it is a general question. The customer only needs general information.,LOW
+Profile picture issue,"Request related to report. According to the customer, it works sometimes but fails occasionally. The customer needs assistance with this feature.",MEDIUM
+Unable to login,This ticket concerns customer account. The customer says it is preventing customers from using the system. Please investigate this as soon as possible.,HIGH
+Critical error in production,The customer has a question about transaction. The request is causing a critical business operation to fail. This is urgent and needs immediate attention.,HIGH
+Attachment upload issue,The customer has a question about document upload. The request works sometimes but fails occasionally. The problem is not blocking the entire service.,MEDIUM
+Critical transaction failure,The customer has a question about security. The request is preventing customers from using the system. The issue is affecting a critical service.,HIGH
+Feedback,The customer has a question about application. The request is a routine information request. The customer only needs general information.,LOW
+Critical error in production,This ticket concerns application. The customer says it requires immediate attention. Please investigate this as soon as possible.,HIGH
+Checkout is not working,Customer reports that production server cannot be accessed. This is urgent and needs immediate attention.,HIGH
+Application feature issue,Customer reports that attachment does not complete as expected. The problem is not blocking the entire service.,MEDIUM
+Critical error in production,Customer reports that account access is affecting multiple customers. Please investigate this as soon as possible.,HIGH
+Service unavailable,Customer needs help regarding service. The issue is preventing customers from using the system. The issue is affecting a critical service.,HIGH
+Search function problem,Customer needs help regarding settings. The issue has a functional issue. The customer needs assistance with this feature.,MEDIUM
+Attachment upload issue,This ticket concerns email. The customer says it does not complete as expected. Please investigate the problem.,MEDIUM
+Feature information,"Request related to working hours. According to the customer, it is a routine information request. The customer only needs general information.",LOW
+Account information request,Customer needs help regarding documentation. The issue is requested before using the service. The customer only needs general information.,LOW
+Working hours,"Request related to application. According to the customer, it is requested for general information. The customer only needs general information.",LOW
+How to use the application,"Request related to profile picture. According to the customer, it is requested for general information. The customer is not reporting a system failure.",LOW
+Profile update error,This ticket concerns document upload. The customer says it is not working correctly. The problem is not blocking the entire service.,MEDIUM
+General question,The customer has a question about service. The request is needed to learn how the application works. This is a routine enquiry.,LOW
+Database connection failed,This ticket concerns customer account. The customer says it has completely failed. This is urgent and needs immediate attention.,HIGH
+Pricing information,Customer reports that product is being asked as a normal enquiry. This is a routine enquiry.,LOW
+Unable to upload document,This ticket concerns search. The customer says it is causing difficulty for the customer. The customer can still use other parts of the application.,MEDIUM
+Service information,This ticket concerns office timings. The customer says it is being asked to understand the service. The customer is not reporting a system failure.,LOW
+Service unavailable,"Request related to payment. According to the customer, it requires immediate attention. This is urgent and needs immediate attention.",HIGH
+Checkout is not working,This ticket concerns database. The customer says it cannot be accessed. This is urgent and needs immediate attention.,HIGH
+System crash,Customer reports that customer account is unavailable. This is urgent and needs immediate attention.,HIGH
+How to change profile picture,Customer needs help regarding office timings. The issue is requested by the customer. There is no service outage.,LOW
+Search function problem,"Request related to search. According to the customer, it is preventing a routine task. Please investigate the problem.",MEDIUM
+General help,This ticket concerns features. The customer says it is requested for general information. There is no service outage.,LOW
+API service down,This ticket concerns account access. The customer says it is preventing the customer from completing an important action. The issue is affecting a critical service.,HIGH
+System crash,This ticket concerns security. The customer says it is preventing customers from using the system. This is urgent and needs immediate attention.,HIGH
+Multiple customers affected,Customer reports that service is causing a critical business operation to fail. This is urgent and needs immediate attention.,HIGH
+Password reset issue,The customer has a question about file upload. The request has a functional issue. The customer needs assistance with this feature.,MEDIUM
+Search function problem,Customer needs help regarding notification. The issue shows an error during normal use. Please investigate the problem.,MEDIUM
+General enquiry,This ticket concerns password. The customer says it is requested before using the service. There is no service outage.,LOW
+Unauthorized account activity,This ticket concerns security. The customer says it has stopped working in production. The issue is affecting a critical service.,HIGH
+Attachment upload issue,This ticket concerns notification. The customer says it needs to be checked. The customer needs assistance with this feature.,MEDIUM
+Service information,This ticket concerns documentation. The customer says it is requested by the customer. This is a routine enquiry.,LOW
+Application guide,"Request related to pricing. According to the customer, it is needed for reference. This is a routine enquiry.",LOW
+Application is slow,"Request related to report. According to the customer, it has a functional issue. Please investigate the problem.",MEDIUM
+Data loss reported,"Request related to production server. According to the customer, it has completely failed. Customers are currently unable to continue their work.",HIGH
+Service information,"Request related to service. According to the customer, it is needed for reference. The customer only needs general information.",LOW
+Feature enquiry,Customer needs help regarding profile picture. The issue is being asked as a normal enquiry. This is a routine enquiry.,LOW
+Critical error in production,Customer needs help regarding login. The issue is blocking an important transaction. This is urgent and needs immediate attention.,HIGH
+Service information,Customer needs help regarding application. The issue is being asked to understand the service. There is no service outage.,LOW
+General help,Customer reports that password is a general question. No immediate action is required.,LOW
+Account information request,The customer has a question about application. The request is not related to a system failure. There is no service outage.,LOW
+Unable to upload document,"Request related to search. According to the customer, it takes longer than expected. The problem is not blocking the entire service.",MEDIUM
+Feature information,This ticket concerns profile picture. The customer says it is requested before using the service. There is no service outage.,LOW
+Request for information,"Request related to documentation. According to the customer, it is needed to learn how the application works. The customer is not reporting a system failure.",LOW
+General question,Customer needs help regarding working hours. The issue is requested for general information. No immediate action is required.,LOW
+Documentation request,Customer needs help regarding pricing. The issue is needed to learn how the application works. This is a routine enquiry.,LOW
+General question,This ticket concerns office timings. The customer says it is a routine information request. There is no service outage.,LOW
+Password reset issue,"Request related to password reset. According to the customer, it is preventing a routine task. The issue affects a routine task.",MEDIUM
+Payment failed,Customer needs help regarding customer account. The issue is affecting multiple customers. Please investigate this as soon as possible.,HIGH
+Attachment upload issue,Customer reports that email takes longer than expected. The issue affects a routine task.,MEDIUM
+General question,The customer has a question about pricing. The request is needed for reference. This is a routine enquiry.,LOW
+Transaction processing stopped,Customer needs help regarding login. The issue is unavailable. Please investigate this as soon as possible.,HIGH
+Feature enquiry,"Request related to profile picture. According to the customer, it is not related to a system failure. The customer is not reporting a system failure.",LOW
+Email notification issue,The customer has a question about form. The request is responding incorrectly. The customer needs assistance with this feature.,MEDIUM
+Working hours,"Request related to working hours. According to the customer, it is a routine information request. The customer only needs general information.",LOW
+Feature enquiry,This ticket concerns general information. The customer says it is a general question. The customer is not reporting a system failure.,LOW
+Service information,This ticket concerns working hours. The customer says it is needed to learn how the application works. There is no service outage.,LOW
+Request for information,This ticket concerns office timings. The customer says it is requested for general information. The customer is not reporting a system failure.,LOW
+Feedback,Customer needs help regarding general information. The issue is being asked as a normal enquiry. This is a routine enquiry.,LOW
+Checkout is not working,This ticket concerns security. The customer says it cannot be accessed. Please investigate this as soon as possible.,HIGH
+Product information,The customer has a question about features. The request is not related to a system failure. The customer only needs general information.,LOW
+How to change profile picture,Customer reports that profile picture is needed to learn how the application works. The customer only needs general information.,LOW
+Attachment upload issue,The customer has a question about password reset. The request is preventing a routine task. Please investigate the problem.,MEDIUM
+Critical transaction failure,Customer reports that database is preventing the customer from completing an important action. Please investigate this as soon as possible.,HIGH
+Transaction processing stopped,This ticket concerns database. The customer says it is blocking an important transaction. Business operations are being affected.,HIGH
+General enquiry,"Request related to service. According to the customer, it is not related to a system failure. There is no service outage.",LOW
+General enquiry,Customer needs help regarding general information. The issue is being asked as a normal enquiry. No immediate action is required.,LOW
+Transaction processing stopped,Customer needs help regarding customer account. The issue is unavailable. Please investigate this as soon as possible.,HIGH
+Unable to upload document,Customer needs help regarding profile. The issue is causing difficulty for the customer. Please investigate the problem.,MEDIUM
+Search function problem,Customer reports that search is preventing a routine task. The issue affects a routine task.,MEDIUM
+Unable to update profile,The customer has a question about settings. The request is responding incorrectly. The customer needs assistance with this feature.,MEDIUM
+Form submission error,This ticket concerns document upload. The customer says it shows an error during normal use. The issue affects a routine task.,MEDIUM
+Feature enquiry,Customer needs help regarding working hours. The issue is requested for general information. The customer only needs general information.,LOW
+Application guide,Customer reports that office timings is requested for general information. This is a routine enquiry.,LOW
+Settings update issue,Customer reports that search works sometimes but fails occasionally. Please investigate the problem.,MEDIUM
+Application completely down,"Request related to transaction. According to the customer, it is preventing the customer from completing an important action. Business operations are being affected.",HIGH
+Service unavailable,"Request related to application. According to the customer, it is affecting multiple customers. Please investigate this as soon as possible.",HIGH
+Transaction processing stopped,Customer needs help regarding service. The issue is preventing the customer from completing an important action. The issue is affecting a critical service.,HIGH
+Unable to download report,"Request related to notification. According to the customer, it is preventing a routine task. The customer needs assistance with this feature.",MEDIUM
+Application guide,"Request related to profile picture. According to the customer, it is a routine information request. No immediate action is required.",LOW
+Multiple customers affected,The customer has a question about login. The request is preventing the customer from completing an important action. Please investigate this as soon as possible.,HIGH
+Working hours,This ticket concerns working hours. The customer says it is a routine information request. The customer is not reporting a system failure.,LOW
+Notification not working,This ticket concerns search. The customer says it is not working correctly. Please investigate the problem.,MEDIUM
+Request for information,The customer has a question about contact details. The request is needed for reference. There is no service outage.,LOW
+Database connection failed,This ticket concerns database. The customer says it is causing a critical business operation to fail. The issue is affecting a critical service.,HIGH
+Payment gateway failure,Customer needs help regarding customer account. The issue is affecting multiple customers. This is urgent and needs immediate attention.,HIGH
+Checkout is not working,The customer has a question about database. The request is preventing customers from using the system. Please investigate this as soon as possible.,HIGH
+Checkout is not working,This ticket concerns production server. The customer says it is affecting multiple customers. Please investigate this as soon as possible.,HIGH
+Profile update error,Customer reports that password reset works sometimes but fails occasionally. The customer can still use other parts of the application.,MEDIUM
+Password reset issue,Customer needs help regarding settings. The issue takes longer than expected. Please investigate the problem.,MEDIUM
+Server is down,This ticket concerns payment. The customer says it is preventing customers from using the system. This is urgent and needs immediate attention.,HIGH
+Multiple customers affected,"Request related to customer account. According to the customer, it requires immediate attention. Please investigate this as soon as possible.",HIGH
+Operating hours,Customer needs help regarding profile picture. The issue is requested by the customer. There is no service outage.,LOW
+General question,Customer needs help regarding service. The issue is requested by the customer. This is a routine enquiry.,LOW
+Application guide,Customer reports that pricing is requested for general information. There is no service outage.,LOW
+Password reset issue,"Request related to settings. According to the customer, it does not complete as expected. The customer needs assistance with this feature.",MEDIUM
+Application feature issue,This ticket concerns search. The customer says it is causing difficulty for the customer. Please investigate the problem.,MEDIUM
+How to use the application,The customer has a question about pricing. The request is requested by the customer. This is a routine enquiry.,LOW
+How to use the application,Customer needs help regarding product. The issue is a general question. There is no service outage.,LOW
+Application guide,Customer needs help regarding features. The issue is requested by the customer. The customer only needs general information.,LOW
+Production system outage,"Request related to database. According to the customer, it requires immediate attention. Business operations are being affected.",HIGH
+Export problem,Customer needs help regarding search. The issue needs to be checked. The problem is not blocking the entire service.,MEDIUM
+System crash,Customer needs help regarding transaction. The issue is preventing the customer from completing an important action. This is urgent and needs immediate attention.,HIGH
+Contact information,This ticket concerns profile picture. The customer says it is requested before using the service. No immediate action is required.,LOW
+Settings update issue,Customer needs help regarding dashboard. The issue is preventing a routine task. The customer can still use other parts of the application.,MEDIUM
+Application completely down,This ticket concerns production server. The customer says it is affecting multiple customers. Business operations are being affected.,HIGH
+How to change profile picture,"Request related to password. According to the customer, it is requested before using the service. There is no service outage.",LOW
+Page display problem,"Request related to search. According to the customer, it is preventing a routine task. The customer can still use other parts of the application.",MEDIUM
+Service information,Customer reports that working hours is requested before using the service. The customer is not reporting a system failure.,LOW
+Feature enquiry,This ticket concerns working hours. The customer says it is needed to learn how the application works. No immediate action is required.,LOW
+Page display problem,Customer reports that notification is causing difficulty for the customer. The issue affects a routine task.,MEDIUM
+Unable to update profile,The customer has a question about attachment. The request does not complete as expected. The problem is not blocking the entire service.,MEDIUM
+How to update password,Customer reports that contact details is a general question. The customer only needs general information.,LOW
+Application guide,"Request related to documentation. According to the customer, it is a routine information request. There is no service outage.",LOW
+Application feature issue,The customer has a question about report. The request does not complete as expected. The customer can still use other parts of the application.,MEDIUM
+Settings update issue,Customer needs help regarding form. The issue is causing difficulty for the customer. The customer can still use other parts of the application.,MEDIUM
+General help,Customer reports that profile picture is a general question. The customer only needs general information.,LOW
+Service information,The customer has a question about pricing. The request is requested before using the service. This is a routine enquiry.,LOW
+Unable to download report,This ticket concerns password reset. The customer says it does not complete as expected. The problem is not blocking the entire service.,MEDIUM
+Office timings,This ticket concerns service. The customer says it is a routine information request. This is a routine enquiry.,LOW
+Page display problem,The customer has a question about document upload. The request is causing difficulty for the customer. The customer can still use other parts of the application.,MEDIUM
+How to use the application,"Request related to service. According to the customer, it is a general question. The customer is not reporting a system failure.",LOW
+Unauthorized account activity,Customer needs help regarding production server. The issue is unavailable. Customers are currently unable to continue their work.,HIGH
+Service unavailable,The customer has a question about customer account. The request is affecting multiple customers. Business operations are being affected.,HIGH
+Documentation request,Customer needs help regarding password. The issue is being asked as a normal enquiry. The customer only needs general information.,LOW
+How to update password,This ticket concerns general information. The customer says it is a general question. No immediate action is required.,LOW
+Critical transaction failure,Customer reports that database is unavailable. This is urgent and needs immediate attention.,HIGH
+Application feature issue,This ticket concerns notification. The customer says it is preventing a routine task. Please investigate the problem.,MEDIUM
+Application guide,Customer reports that features is being asked as a normal enquiry. This is a routine enquiry.,LOW
+How to use the application,Customer reports that office timings is requested before using the service. The customer only needs general information.,LOW
+Working hours,Customer needs help regarding contact details. The issue is requested by the customer. No immediate action is required.,LOW
+Report generation problem,This ticket concerns dashboard. The customer says it has a functional issue. The problem is not blocking the entire service.,MEDIUM
+Profile picture issue,Customer needs help regarding report. The issue takes longer than expected. The issue affects a routine task.,MEDIUM
+Data loss reported,Customer needs help regarding transaction. The issue is preventing the customer from completing an important action. This is urgent and needs immediate attention.,HIGH
+Search function problem,This ticket concerns file upload. The customer says it has a functional issue. The customer can still use other parts of the application.,MEDIUM
+Critical transaction failure,Customer needs help regarding application. The issue requires immediate attention. Business operations are being affected.,HIGH
+Settings update issue,The customer has a question about report. The request shows an error during normal use. The customer can still use other parts of the application.,MEDIUM
+Request for information,The customer has a question about general information. The request is a routine information request. This is a routine enquiry.,LOW
+Multiple customers affected,Customer reports that service is preventing customers from using the system. Please investigate this as soon as possible.,HIGH
+General enquiry,Customer needs help regarding contact details. The issue is requested by the customer. The customer only needs general information.,LOW
+Application completely down,The customer has a question about login. The request is preventing customers from using the system. This is urgent and needs immediate attention.,HIGH
+Unable to login,The customer has a question about transaction. The request has completely failed. Please investigate this as soon as possible.,HIGH
+How to use the application,Customer needs help regarding general information. The issue is a general question. The customer only needs general information.,LOW
+Page display problem,Customer needs help regarding document upload. The issue is not working correctly. The issue affects a routine task.,MEDIUM
+Database connection failed,"Request related to application. According to the customer, it is preventing customers from using the system. Business operations are being affected.",HIGH
+Cannot access account,Customer needs help regarding service. The issue is preventing the customer from completing an important action. Please investigate this as soon as possible.,HIGH
+Office timings,Customer reports that application is being asked to understand the service. The customer is not reporting a system failure.,LOW
+Payment gateway failure,Customer needs help regarding service. The issue cannot be accessed. This is urgent and needs immediate attention.,HIGH
+How to change profile picture,Customer needs help regarding contact details. The issue is not related to a system failure. This is a routine enquiry.,LOW
+Payment gateway failure,"Request related to application. According to the customer, it is preventing the customer from completing an important action. Customers are currently unable to continue their work.",HIGH
+Working hours,"Request related to service. According to the customer, it is requested before using the service. This is a routine enquiry.",LOW
+Service unavailable,Customer needs help regarding application. The issue is affecting multiple customers. This is urgent and needs immediate attention.,HIGH
+Password reset issue,The customer has a question about profile. The request does not complete as expected. The problem is not blocking the entire service.,MEDIUM
+Production system outage,"Request related to login. According to the customer, it is preventing the customer from completing an important action. This is urgent and needs immediate attention.",HIGH
+Service unavailable,Customer reports that application is unavailable. The issue is affecting a critical service.,HIGH
+Form submission error,This ticket concerns form. The customer says it is causing difficulty for the customer. The issue affects a routine task.,MEDIUM
+Feature information,The customer has a question about application. The request is needed to learn how the application works. No immediate action is required.,LOW
+Documentation request,"Request related to documentation. According to the customer, it is not related to a system failure. The customer only needs general information.",LOW
+Dashboard loading problem,"Request related to report. According to the customer, it shows an error during normal use. The customer needs assistance with this feature.",MEDIUM
+Unable to update profile,Customer needs help regarding form. The issue works sometimes but fails occasionally. The problem is not blocking the entire service.,MEDIUM
+Request for information,The customer has a question about general information. The request is being asked as a normal enquiry. There is no service outage.,LOW
+Cannot access account,This ticket concerns login. The customer says it is preventing the customer from completing an important action. Please investigate this as soon as possible.,HIGH
+Application feature issue,This ticket concerns form. The customer says it is causing difficulty for the customer. The problem is not blocking the entire service.,MEDIUM
+Export problem,The customer has a question about attachment. The request works sometimes but fails occasionally. The issue affects a routine task.,MEDIUM
+Request for information,The customer has a question about contact details. The request is requested by the customer. This is a routine enquiry.,LOW
+Unable to download report,This ticket concerns file upload. The customer says it is causing difficulty for the customer. The customer needs assistance with this feature.,MEDIUM
+Unable to download report,Customer needs help regarding password reset. The issue takes longer than expected. The issue affects a routine task.,MEDIUM
+Application guide,The customer has a question about pricing. The request is a general question. The customer is not reporting a system failure.,LOW
+Feature information,"Request related to pricing. According to the customer, it is requested by the customer. There is no service outage.",LOW
+Form submission error,Customer needs help regarding settings. The issue shows an error during normal use. The issue affects a routine task.,MEDIUM
+Notification not working,This ticket concerns attachment. The customer says it shows an error during normal use. The customer can still use other parts of the application.,MEDIUM
+How to use the application,Customer reports that office timings is requested before using the service. No immediate action is required.,LOW
+Profile picture issue,The customer has a question about document upload. The request is preventing a routine task. The customer needs assistance with this feature.,MEDIUM
+Unable to upload document,This ticket concerns search. The customer says it takes longer than expected. The issue affects a routine task.,MEDIUM
+Export problem,The customer has a question about search. The request takes longer than expected. The customer needs assistance with this feature.,MEDIUM
+Notification not working,Customer needs help regarding form. The issue is not working correctly. The customer can still use other parts of the application.,MEDIUM
+How to change profile picture,Customer reports that contact details is being asked to understand the service. No immediate action is required.,LOW
+Export problem,This ticket concerns settings. The customer says it is not working correctly. The issue affects a routine task.,MEDIUM
+Report generation problem,This ticket concerns email. The customer says it shows an error during normal use. The issue affects a routine task.,MEDIUM
+General question,Customer reports that password is being asked as a normal enquiry. No immediate action is required.,LOW
+Unable to download report,This ticket concerns document upload. The customer says it works sometimes but fails occasionally. The issue affects a routine task.,MEDIUM
+Checkout is not working,Customer needs help regarding account access. The issue is blocking an important transaction. Please investigate this as soon as possible.,HIGH
+Documentation request,"Request related to password. According to the customer, it is requested before using the service. No immediate action is required.",LOW
+Settings update issue,"Request related to report. According to the customer, it does not complete as expected. The problem is not blocking the entire service.",MEDIUM
+Form submission error,Customer reports that form needs to be checked. Please investigate the problem.,MEDIUM
+Working hours,This ticket concerns password. The customer says it is requested by the customer. No immediate action is required.,LOW
+Application guide,This ticket concerns pricing. The customer says it is a general question. No immediate action is required.,LOW
+How to update password,The customer has a question about contact details. The request is requested for general information. There is no service outage.,LOW
+Production system outage,The customer has a question about service. The request requires immediate attention. The issue is affecting a critical service.,HIGH
+Data loss reported,"Request related to login. According to the customer, it is affecting multiple customers. Customers are currently unable to continue their work.",HIGH
+Unable to update profile,This ticket concerns attachment. The customer says it needs to be checked. Please investigate the problem.,MEDIUM
+Documentation request,Customer reports that features is a routine information request. No immediate action is required.,LOW
+System crash,Customer needs help regarding database. The issue is blocking an important transaction. Business operations are being affected.,HIGH
+Password reset issue,This ticket concerns profile. The customer says it does not complete as expected. The issue affects a routine task.,MEDIUM
+How to change profile picture,"Request related to pricing. According to the customer, it is a general question. No immediate action is required.",LOW
+Office timings,"Request related to product. According to the customer, it is needed for reference. No immediate action is required.",LOW
+Report generation problem,Customer needs help regarding settings. The issue does not complete as expected. The customer needs assistance with this feature.,MEDIUM
+Notification not working,This ticket concerns settings. The customer says it is not working correctly. The issue affects a routine task.,MEDIUM
+Feature enquiry,"Request related to office timings. According to the customer, it is requested before using the service. No immediate action is required.",LOW
+Profile update error,This ticket concerns search. The customer says it is preventing a routine task. The problem is not blocking the entire service.,MEDIUM
+Profile update error,The customer has a question about email. The request shows an error during normal use. The customer needs assistance with this feature.,MEDIUM
+Critical error in production,Customer needs help regarding customer account. The issue requires immediate attention. The issue is affecting a critical service.,HIGH
+Service information,This ticket concerns pricing. The customer says it is requested before using the service. This is a routine enquiry.,LOW
+Unable to upload document,Customer needs help regarding report. The issue takes longer than expected. The customer needs assistance with this feature.,MEDIUM
+File upload problem,Customer needs help regarding password reset. The issue is responding incorrectly. The issue affects a routine task.,MEDIUM
+General question,Customer reports that contact details is needed to learn how the application works. No immediate action is required.,LOW
+Product information,The customer has a question about service. The request is a routine information request. The customer only needs general information.,LOW
+Feedback,"Request related to contact details. According to the customer, it is requested by the customer. The customer is not reporting a system failure.",LOW
+Report generation problem,Customer needs help regarding profile. The issue takes longer than expected. The customer can still use other parts of the application.,MEDIUM
+Data loss reported,Customer needs help regarding database. The issue requires immediate attention. Business operations are being affected.,HIGH
+Data loss reported,Customer reports that customer account has stopped working in production. Please investigate this as soon as possible.,HIGH
+Product information,This ticket concerns contact details. The customer says it is needed for reference. No immediate action is required.,LOW
+Account locked,The customer has a question about payment. The request is blocking an important transaction. This is urgent and needs immediate attention.,HIGH
+Feature enquiry,The customer has a question about contact details. The request is being asked as a normal enquiry. The customer only needs general information.,LOW
+Cannot access account,Customer reports that transaction is preventing customers from using the system. Customers are currently unable to continue their work.,HIGH
+Transaction processing stopped,The customer has a question about production server. The request is unavailable. Customers are currently unable to continue their work.,HIGH
+Application completely down,Customer reports that customer account has completely failed. This is urgent and needs immediate attention.,HIGH
+Password reset issue,This ticket concerns notification. The customer says it shows an error during normal use. The problem is not blocking the entire service.,MEDIUM
+Database connection failed,"Request related to security. According to the customer, it is blocking an important transaction. The issue is affecting a critical service.",HIGH
+Search function problem,Customer reports that search takes longer than expected. The problem is not blocking the entire service.,MEDIUM
+Feedback,This ticket concerns profile picture. The customer says it is not related to a system failure. This is a routine enquiry.,LOW
+Report generation problem,The customer has a question about document upload. The request works sometimes but fails occasionally. The customer needs assistance with this feature.,MEDIUM
+Export problem,Customer needs help regarding form. The issue is preventing a routine task. Please investigate the problem.,MEDIUM
+Payment failed,The customer has a question about application. The request requires immediate attention. Business operations are being affected.,HIGH
+Service unavailable,"Request related to login. According to the customer, it requires immediate attention. Customers are currently unable to continue their work.",HIGH
+How to update password,This ticket concerns features. The customer says it is a general question. There is no service outage.,LOW
+Application feature issue,The customer has a question about form. The request is not working correctly. The issue affects a routine task.,MEDIUM
+Multiple customers affected,This ticket concerns account access. The customer says it is causing a critical business operation to fail. This is urgent and needs immediate attention.,HIGH
+Account locked,The customer has a question about security. The request is affecting multiple customers. The issue is affecting a critical service.,HIGH
+Unable to download report,Customer reports that settings works sometimes but fails occasionally. The problem is not blocking the entire service.,MEDIUM
+Critical error in production,Customer reports that customer account is preventing customers from using the system. Customers are currently unable to continue their work.,HIGH
+Unable to upload document,This ticket concerns attachment. The customer says it needs to be checked. Please investigate the problem.,MEDIUM
+Working hours,Customer reports that general information is needed for reference. There is no service outage.,LOW
+Account information request,Customer needs help regarding contact details. The issue is a general question. There is no service outage.,LOW
+Account locked,The customer has a question about production server. The request is causing a critical business operation to fail. The issue is affecting a critical service.,HIGH
+Report generation problem,"Request related to profile. According to the customer, it has a functional issue. The customer needs assistance with this feature.",MEDIUM
+Cannot access account,This ticket concerns account access. The customer says it requires immediate attention. Please investigate this as soon as possible.,HIGH
+Pricing information,The customer has a question about password. The request is requested by the customer. There is no service outage.,LOW
+Unable to update profile,This ticket concerns settings. The customer says it has a functional issue. The customer can still use other parts of the application.,MEDIUM
+Feature information,The customer has a question about service. The request is being asked as a normal enquiry. No immediate action is required.,LOW
+Account locked,The customer has a question about login. The request is unavailable. Please investigate this as soon as possible.,HIGH
+Service information,Customer reports that application is requested by the customer. The customer only needs general information.,LOW
+Production system outage,This ticket concerns application. The customer says it is preventing the customer from completing an important action. Please investigate this as soon as possible.,HIGH
+Multiple customers affected,This ticket concerns security. The customer says it is preventing customers from using the system. This is urgent and needs immediate attention.,HIGH
+File upload problem,"Request related to form. According to the customer, it does not complete as expected. Please investigate the problem.",MEDIUM
+Form submission error,This ticket concerns file upload. The customer says it needs to be checked. The issue affects a routine task.,MEDIUM
+Email notification issue,Customer needs help regarding file upload. The issue needs to be checked. Please investigate the problem.,MEDIUM
+How to change profile picture,Customer needs help regarding password. The issue is a general question. There is no service outage.,LOW
+Unable to update profile,"Request related to profile. According to the customer, it takes longer than expected. Please investigate the problem.",MEDIUM
+How to use the application,Customer reports that pricing is being asked to understand the service. No immediate action is required.,LOW
+Working hours,Customer reports that general information is requested by the customer. No immediate action is required.,LOW
+How to use the application,The customer has a question about password. The request is a routine information request. The customer only needs general information.,LOW
+Application completely down,The customer has a question about transaction. The request is preventing customers from using the system. Please investigate this as soon as possible.,HIGH
+Production system outage,Customer reports that account access is causing a critical business operation to fail. Business operations are being affected.,HIGH
+Attachment upload issue,This ticket concerns settings. The customer says it does not complete as expected. The problem is not blocking the entire service.,MEDIUM
+Notification not working,Customer reports that password reset has a functional issue. The customer needs assistance with this feature.,MEDIUM
+Operating hours,Customer reports that pricing is requested before using the service. There is no service outage.,LOW
+Unable to login,"Request related to transaction. According to the customer, it has completely failed. Business operations are being affected.",HIGH
+How to update password,The customer has a question about application. The request is requested by the customer. This is a routine enquiry.,LOW
+Application feature issue,Customer reports that password reset needs to be checked. The customer can still use other parts of the application.,MEDIUM
+Notification not working,"Request related to dashboard. According to the customer, it is not working correctly. The customer needs assistance with this feature.",MEDIUM
+Server is down,Customer needs help regarding production server. The issue is preventing the customer from completing an important action. Customers are currently unable to continue their work.,HIGH
+Payment gateway failure,Customer reports that account access cannot be accessed. The issue is affecting a critical service.,HIGH
+Payment gateway failure,Customer needs help regarding security. The issue is affecting multiple customers. Please investigate this as soon as possible.,HIGH
+Profile update error,Customer needs help regarding document upload. The issue is preventing a routine task. Please investigate the problem.,MEDIUM
+Production system outage,Customer needs help regarding security. The issue is unavailable. Please investigate this as soon as possible.,HIGH
+Critical transaction failure,Customer needs help regarding service. The issue has stopped working in production. Please investigate this as soon as possible.,HIGH
+Account information request,Customer reports that profile picture is requested for general information. There is no service outage.,LOW
+Critical transaction failure,"Request related to service. According to the customer, it is preventing the customer from completing an important action. The issue is affecting a critical service.",HIGH
+Settings update issue,Customer reports that report is causing difficulty for the customer. The problem is not blocking the entire service.,MEDIUM
+General enquiry,This ticket concerns documentation. The customer says it is requested before using the service. No immediate action is required.,LOW
+Pricing information,Customer reports that office timings is needed for reference. The customer is not reporting a system failure.,LOW
+Dashboard loading problem,The customer has a question about dashboard. The request is responding incorrectly. The problem is not blocking the entire service.,MEDIUM
+Office timings,"Request related to general information. According to the customer, it is being asked to understand the service. The customer only needs general information.",LOW
+Notification not working,This ticket concerns search. The customer says it needs to be checked. The customer can still use other parts of the application.,MEDIUM
+How to update password,Customer needs help regarding general information. The issue is not related to a system failure. The customer is not reporting a system failure.,LOW
+Critical error in production,This ticket concerns payment. The customer says it is blocking an important transaction. Business operations are being affected.,HIGH
+Application guide,Customer needs help regarding password. The issue is requested before using the service. The customer only needs general information.,LOW
+Dashboard loading problem,This ticket concerns email. The customer says it takes longer than expected. Please investigate the problem.,MEDIUM
+Application is slow,Customer reports that password reset shows an error during normal use. The problem is not blocking the entire service.,MEDIUM
+How to use the application,Customer needs help regarding documentation. The issue is requested before using the service. No immediate action is required.,LOW
+Profile update error,This ticket concerns search. The customer says it is causing difficulty for the customer. The issue affects a routine task.,MEDIUM
+Account information request,This ticket concerns general information. The customer says it is a general question. There is no service outage.,LOW
+Application feature issue,Customer needs help regarding password reset. The issue has a functional issue. The customer can still use other parts of the application.,MEDIUM
+Production system outage,Customer reports that account access is preventing the customer from completing an important action. The issue is affecting a critical service.,HIGH
+Critical error in production,Customer reports that customer account has stopped working in production. The issue is affecting a critical service.,HIGH
+Email notification issue,"Request related to profile. According to the customer, it is preventing a routine task. Please investigate the problem.",MEDIUM
+System crash,"Request related to production server. According to the customer, it has stopped working in production. Business operations are being affected.",HIGH
+Working hours,"Request related to office timings. According to the customer, it is requested for general information. The customer only needs general information.",LOW
+Account locked,Customer needs help regarding login. The issue is affecting multiple customers. Please investigate this as soon as possible.,HIGH
+How to change profile picture,The customer has a question about password. The request is being asked as a normal enquiry. This is a routine enquiry.,LOW
+Payment failed,"Request related to database. According to the customer, it is blocking an important transaction. Customers are currently unable to continue their work.",HIGH
+Unable to download report,This ticket concerns notification. The customer says it is preventing a routine task. The problem is not blocking the entire service.,MEDIUM
+API service down,Customer needs help regarding account access. The issue is blocking an important transaction. Customers are currently unable to continue their work.,HIGH
+Working hours,The customer has a question about working hours. The request is requested for general information. The customer is not reporting a system failure.,LOW
+General help,Customer needs help regarding profile picture. The issue is requested for general information. The customer is not reporting a system failure.,LOW
+Payment failed,"Request related to login. According to the customer, it is affecting multiple customers. Customers are currently unable to continue their work.",HIGH
+Critical transaction failure,Customer needs help regarding service. The issue is blocking an important transaction. The issue is affecting a critical service.,HIGH
+Password reset issue,Customer needs help regarding file upload. The issue is responding incorrectly. The issue affects a routine task.,MEDIUM
+Transaction processing stopped,Customer needs help regarding payment. The issue has stopped working in production. The issue is affecting a critical service.,HIGH
+Account information request,This ticket concerns password. The customer says it is requested before using the service. The customer only needs general information.,LOW
+General question,Customer reports that general information is being asked to understand the service. No immediate action is required.,LOW
+General question,Customer needs help regarding office timings. The issue is requested for general information. The customer only needs general information.,LOW
+Service information,Customer reports that profile picture is a routine information request. This is a routine enquiry.,LOW
+Account information request,This ticket concerns product. The customer says it is being asked to understand the service. No immediate action is required.,LOW

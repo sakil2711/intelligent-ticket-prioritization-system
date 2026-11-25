@@ -1,0 +1,287 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intelligent Ticket System | Login</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            background: #f3f5f9;
+            font-family: Arial, sans-serif;
+            color: #202938;
+        }
+
+        .card {
+            background: white;
+            width: min(420px, 92vw);
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 10px 35px #00000012;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 26px;
+        }
+
+        p {
+            text-align: center;
+            color: #64748b;
+        }
+
+        label {
+            display: block;
+            margin: 15px 0 6px;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            font-size: 15px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 20px;
+            border: 0;
+            border-radius: 8px;
+            background: #2563eb;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        .switch {
+            background: none;
+            color: #2563eb;
+            margin-top: 10px;
+        }
+
+        #message {
+            margin-top: 15px;
+            text-align: center;
+            overflow-wrap: anywhere;
+        }
+
+        [hidden] {
+            display: none !important;
+        }
+    </style>
+</head>
+
+<body>
+<div class="card">
+    <h1>Intelligent Ticket System</h1>
+    <p id="subtitle">Sign in to your customer account</p>
+
+    <form id="authForm">
+        <div id="nameGroup" hidden>
+            <label for="name">Full name</label>
+            <input
+                    id="name"
+                    name="name"
+                    autocomplete="name"
+            >
+        </div>
+
+        <label for="email">Email address</label>
+        <input
+                id="email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                required
+        >
+
+        <label for="password">Password</label>
+        <input
+                id="password"
+                name="password"
+                type="password"
+                autocomplete="current-password"
+                minlength="8"
+                required
+        >
+
+        <button id="submitButton" type="submit">
+            Log In
+        </button>
+    </form>
+
+    <button class="switch" id="switchButton" type="button">
+        Create a new customer account
+    </button>
+
+    <div id="message" role="status" aria-live="polite"></div>
+</div>
+
+<script>
+    const form = document.getElementById("authForm");
+    const nameGroup = document.getElementById("nameGroup");
+    const nameInput = document.getElementById("name");
+    const emailInput = document.getElementById("email");
+    const passwordInput = document.getElementById("password");
+    const subtitle = document.getElementById("subtitle");
+    const submitButton = document.getElementById("submitButton");
+    const switchButton = document.getElementById("switchButton");
+    const message = document.getElementById("message");
+
+    let isRegister = false;
+
+    switchButton.addEventListener("click", () => {
+        isRegister = !isRegister;
+
+        nameGroup.hidden = !isRegister;
+        nameInput.required = isRegister;
+
+        passwordInput.autocomplete =
+            isRegister ? "new-password" : "current-password";
+
+        subtitle.textContent = isRegister
+            ? "Create your customer account"
+            : "Sign in to your customer account";
+
+        submitButton.textContent = isRegister
+            ? "Register"
+            : "Log In";
+
+        switchButton.textContent = isRegister
+            ? "Already registered? Log in"
+            : "Create a new customer account";
+
+        message.textContent = "";
+    });
+
+    async function readResponse(response) {
+        const result = await response.json().catch(() => ({}));
+
+        if (!response.ok) {
+            throw new Error(
+                result.message ||
+                result.error ||
+                "Request failed (" + response.status + ")."
+            );
+        }
+
+        return result;
+    }
+
+    async function redirectByRole() {
+        // Retrieve the role from the authenticated backend session.
+        const response = await fetch("/auth/me", {
+            method: "GET",
+            credentials: "same-origin",
+            headers: {
+                "Accept": "application/json"
+            }
+        });
+
+        const user = await readResponse(response);
+
+        if (user.role === "CUSTOMER") {
+            window.location.replace("/dashboard.html");
+            return;
+        }
+
+        if (user.role === "AGENT") {
+            window.location.replace("/dashboard.html");
+            return;
+        }
+
+        throw new Error(
+            "Your account role could not be verified. Please contact support."
+        );
+    }
+
+    form.addEventListener("submit", async (event) => {
+        event.preventDefault();
+
+        message.textContent = "Please wait...";
+        submitButton.disabled = true;
+        switchButton.disabled = true;
+
+        const payload = {
+            email: emailInput.value.trim(),
+            password: passwordInput.value
+        };
+
+        const registering = isRegister;
+        const endpoint = registering
+            ? "/auth/register"
+            : "/auth/login";
+
+        if (registering) {
+            payload.name = nameInput.value.trim();
+
+            // Registration is always for customers.
+            // The backend must enforce this independently.
+            payload.role = "CUSTOMER";
+        }
+
+        try {
+            const response = await fetch(endpoint, {
+                method: "POST",
+                credentials: "same-origin",
+                headers: {
+                    "Content-Type": "application/json",
+                    "Accept": "application/json"
+                },
+                body: JSON.stringify(payload)
+            });
+
+            await readResponse(response);
+
+            if (registering) {
+                message.textContent =
+                    "Registration successful. Please log in.";
+
+                isRegister = false;
+                nameGroup.hidden = true;
+                nameInput.required = false;
+                nameInput.value = "";
+                passwordInput.value = "";
+                passwordInput.autocomplete = "current-password";
+
+                subtitle.textContent =
+                    "Sign in to your customer account";
+
+                submitButton.textContent = "Log In";
+
+                switchButton.textContent =
+                    "Create a new customer account";
+
+                return;
+            }
+
+            message.textContent = "Login successful. Redirecting...";
+
+            await redirectByRole();
+
+        } catch (error) {
+            message.textContent = error.message;
+        } finally {
+            submitButton.disabled = false;
+            switchButton.disabled = false;
+        }
+    });
+</script>
+</body>
+</html>
