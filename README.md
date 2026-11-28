@@ -243,7 +243,6 @@ The trained model and vectorizer are stored as serialized `.pkl` files and used 
 Computer Science Engineering Student
 
 - GitHub: [@sakil2711](https://github.com/sakil2711)
-- LinkedIn: [sakilsk](https://linkedin.com/in/sakilsk)
 
 ---
 
